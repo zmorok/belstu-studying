@@ -66,13 +66,22 @@
         <a href="03%20course/06%20semester/%D0%9F%D0%9F%D0%9E"><img src="https://img.shields.io/badge/%D0%9F%D0%9F%D0%9E-UML%2FIDEF-6D28D9?style=flat-square&amp;labelColor=1f2937" alt="ППО (UML/IDEF)" height="22" /></a><br/>
         <a href="03%20course/06%20semester/%D0%A0%D0%98%D0%A1"><img src="https://img.shields.io/badge/%D0%A0%D0%98%D0%A1-C%2B%2B%2FSQL-00599C?style=flat-square&amp;labelColor=1f2937&amp;logo=cplusplus&amp;logoColor=white" alt="РИС (C++/SQL)" height="22" /></a><br/>
         <a href="03%20course/06%20semester/%D0%A1%D0%A2%D0%A1%D0%A0"><img src="https://img.shields.io/badge/%D0%A1%D0%A2%D0%A1%D0%A0%20%D1%87.2-Node.js-339933?style=flat-square&amp;labelColor=1f2937&amp;logo=nodedotjs&amp;logoColor=white" alt="СТСР ч.2 (Node.js)" height="22" /></a><br/>
-        <a href="03%20course/06%20semester/%D0%AD%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D0%BA%D0%B0"><img src="https://img.shields.io/badge/%D0%AD%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D0%BA%D0%B0-Excel-217346?style=flat-square&amp;labelColor=1f2937" alt="Экономика (Excel)" height="22" /></a><br/>
+        <a href="03%20course/06%20semester/%D0%AD%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D0%BA%D0%B0"><img src="https://img.shields.io/badge/%D0%AD%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D0%BA%D0%B0%20%D1%87.1-Excel-217346?style=flat-square&amp;labelColor=1f2937" alt="Экономика ч.1 (Excel)" height="22" /></a><br/>
         </p>
         <img src=".github/spacer.svg" width="180" height="1" alt="" />
       </td>
       <td align="left" valign="top">
         <p><strong>7-й семестр</strong><br/>
-        <em>в процессе…</em>
+        <a href="04%20course/07%20semester/%D0%90%D0%98%D0%A1"><img src="https://img.shields.io/badge/%D0%90%D0%98%D0%A1-IIS%2FAD%2F1C-0078D4?style=flat-square&amp;labelColor=1f2937" alt="АИС (IIS/AD/1C)" height="22" /></a><br/>
+        <a href="04%20course/07%20semester/%D0%98%D0%9F%D0%9F%D0%A0%D0%9F%D0%9E"><img src="https://img.shields.io/badge/%D0%98%D0%9F%D0%9F%D0%A0%D0%9F%D0%9E-Jenkins%2FDocker-D24939?style=flat-square&amp;labelColor=1f2937&amp;logo=jenkins&amp;logoColor=white" alt="ИППРПО (Jenkins/Docker)" height="22" /></a><br/>
+        <a href="04%20course/07%20semester/%D0%9C%D0%A1%D0%A5%D0%9E%D0%B8%D0%90%D0%94"><img src="https://img.shields.io/badge/%D0%9C%D0%A1%D0%A5%D0%9E%D0%B8%D0%90%D0%94%20%D1%87.2-Python%20ML-3776AB?style=flat-square&amp;labelColor=1f2937&amp;logo=python&amp;logoColor=white" alt="МСХОиАД ч.2 (Python ML)" height="22" /></a><br/>
+        <a href="04%20course/07%20semester/%D0%9E%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D1%8B%D0%B5%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B"><img src="https://img.shields.io/badge/%D0%9E%D0%B1%D0%BB%D0%B0%D0%BA%D0%B0-CentOS%2FSalesforce-00A1E0?style=flat-square&amp;labelColor=1f2937" alt="Облачные системы (CentOS/Salesforce)" height="22" /></a><br/>
+        <a href="04%20course/07%20semester/%D0%9E%D0%A3%D0%98%D0%A1"><img src="https://img.shields.io/badge/%D0%9E%D0%A3%D0%98%D0%A1-Python%2FMath-4B5563?style=flat-square&amp;labelColor=1f2937&amp;logo=python&amp;logoColor=white" alt="ОУИС (Python/Math)" height="22" /></a><br/>
+        <a href="04%20course/07%20semester/%D0%A1%D0%98%D0%A2"><img src="https://img.shields.io/badge/%D0%A1%D0%98%D0%A2-ISO%2F%D0%93%D0%9E%D0%A1%D0%A2-475569?style=flat-square&amp;labelColor=1f2937" alt="СИТ (ISO/ГОСТ)" height="22" /></a><br/>
+        <a href="04%20course/07%20semester/%D0%A1%D0%A2%D0%A1%D0%A0"><img src="https://img.shields.io/badge/%D0%A1%D0%A2%D0%A1%D0%A0%20%D1%87.3-Node.js-339933?style=flat-square&amp;labelColor=1f2937&amp;logo=nodedotjs&amp;logoColor=white" alt="СТСР ч.3 (Node.js)" height="22" /></a><br/>
+        <a href="04%20course/07%20semester/%D0%A2%D0%9F%D0%9E"><img src="https://img.shields.io/badge/%D0%A2%D0%9F%D0%9E-QA%2FTests-0F766E?style=flat-square&amp;labelColor=1f2937" alt="ТПО (QA/Tests)" height="22" /></a><br/>
+        <a href="04%20course/07%20semester/%D0%A3%D0%98%D0%A2%D0%9F"><img src="https://img.shields.io/badge/%D0%A3%D0%98%D0%A2%D0%9F-MS%20Project-1D4ED8?style=flat-square&amp;labelColor=1f2937" alt="УИТП (MS Project)" height="22" /></a><br/>
+        <a href="04%20course/07%20semester/%D0%AD%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D0%BA%D0%B0"><img src="https://img.shields.io/badge/%D0%AD%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D0%BA%D0%B0%20%D1%87.2-Excel-217346?style=flat-square&amp;labelColor=1f2937" alt="Экономика ч.2 (Excel)" height="22" /></a><br/>
         </p>
         <img src=".github/spacer.svg" width="180" height="1" alt="" />
       </td>
@@ -115,7 +124,7 @@
     </tr>
     <tr>
       <td colspan="4" align="center">
-        <a href="https://github.com/zmorok/diploma"><img src="https://img.shields.io/badge/%D0%94%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC-GitHub-7C3AED?style=flat-square&amp;labelColor=1f2937&amp;logo=github&amp;logoColor=white" alt="Диплом — GitHub" height="26" /></a>
+        <a href="https://github.com/zmorok/diploma"><img src=".github/diploma-button.svg" alt="Diploma" width="100%" /></a>
       </td>
     </tr>
   </tbody>
