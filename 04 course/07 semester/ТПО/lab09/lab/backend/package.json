@@ -1,0 +1,17 @@
+{
+  "name": "simple-users-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node scripts/runTests.js",
+    "routes": "node scripts/listRoutes.js"
+  },
+  "dependencies": {
+    "express": "5.3.0"
+  }
+}

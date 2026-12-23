@@ -1,0 +1,23 @@
+Название:
+Seeds (Wheat Kernels)
+
+Тип задачи:
+Классификация (Основной)
+
+Официальная страница:
+https://archive.ics.uci.edu/dataset/236/seeds
+
+Прямая ссылка на исходный файл:
+https://archive.ics.uci.edu/static/public/236/seeds.zip
+
+DOI:
+10.24432/C5H30K
+
+Дата подготовки:
+2026-11-10
+
+Исходный файл:
+raw\seeds.zip -> seeds_dataset.txt
+
+Рабочий файл:
+dataset.csv

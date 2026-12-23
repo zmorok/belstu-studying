@@ -1,0 +1,30 @@
+syntax = "proto3";
+
+package lab06;
+
+service Lab06_p {
+  rpc SUM (reqParams_2_double) returns (resParams_2_double);
+  rpc SUB (reqParams_2_double) returns (resParams_2_double);
+  rpc MUL (reqParams_2_double) returns (resParams_2_double);
+  rpc DIV (reqParams_2_double) returns (resParams_2_double);
+  rpc FACT (reqParam_1_int) returns (resParam_1_int);
+}
+
+// request
+message reqParams_2_double {
+  double x = 1;
+  double y = 2;
+}
+
+message reqParam_1_int {
+  int32 x = 1;
+}
+
+// response
+message resParams_2_double {
+  double z = 1;
+}
+
+message resParam_1_int {
+  int32 y = 1;
+}

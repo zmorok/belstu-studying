@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <title>TDWA02-01</title>
+  <link rel="stylesheet" href="./TDWA02-01.css" />
+</head>
+
+<body>
+  <div class="container">
+    <h1>HTML file</h1>
+    <div class="inputs">
+      <select id="op">
+        <option value="ADD" selected>Сложение (ADD)</option>
+        <option value="SUB">Вычитание (SUB)</option>
+        <option value="MUL">Умножение (MUL)</option>
+        <option value="DIV">Деление (DIV)</option>
+      </select>
+      <input type="number" id="x" placeholder="X">
+      <input type="number" id="y" placeholder="Y">
+    </div>
+    <div class="actions">
+      <button id="btn-get">GET</button>
+      <button id="btn-post">POST</button>
+      <button id="btn-put">PUT</button>
+      <button id="btn-delete">DELETE</button>
+    </div>
+    <div class="response-panel">
+      <pre id="result">Ожидание действий...</pre>
+    </div>
+  </div>
+  <script src="./TDWA02-01.js"></script>
+</body>
+
+</html>

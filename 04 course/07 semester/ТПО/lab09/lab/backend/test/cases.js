@@ -1,0 +1,193 @@
+export const userCases = [
+  // --- ПОЗИТИВНЫЕ ТЕСТ-КЕЙСЫ ---
+  {
+    id: 'M01',
+    name: 'Минимальное валидное тело (name, email, age)',
+    status: 201,
+    json: { name: 'Дмитрий Соколов', email: 'dmitry@test.local', age: 25 },
+  },
+  {
+    id: 'M02',
+    name: 'Полный набор полей, включая role',
+    status: 201,
+    json: { name: 'Ольга Васильева', email: 'olga@test.local', age: 29, role: 'user' },
+  },
+  {
+    id: 'M03',
+    name: 'Граничное значение длины имени: минимум 2 символа',
+    status: 201,
+    json: { name: 'Ян', email: 'yan@test.local', age: 20 },
+  },
+  {
+    id: 'M04',
+    name: 'Граничное значение длины имени: максимум 50 символов',
+    status: 201,
+    json: { name: 'А'.repeat(50), email: 'max_name@test.local', age: 30 },
+  },
+  {
+    id: 'M05',
+    name: 'Граничное значение возраста: минимум 1 год',
+    status: 201,
+    json: { name: 'Младенец', email: 'baby@test.local', age: 1 },
+  },
+  {
+    id: 'M06',
+    name: 'Граничное значение возраста: максимум 120 лет',
+    status: 201,
+    json: { name: 'Долгожитель', email: 'senior@test.local', age: 120 },
+  },
+  {
+    id: 'M07',
+    name: 'Обрезка пробелов по краям имени',
+    status: 201,
+    json: { name: '   Пробельный Пользователь   ', email: 'spaces@test.local', age: 33 },
+  },
+
+  // --- НЕГАТИВНЫЕ ТЕСТ-КЕЙСЫ: ОБЯЗАТЕЛЬНЫЕ ПОЛЯ И ПУСТОЕ ТЕЛО ---
+  {
+    id: 'M08',
+    name: 'Пустой JSON объект {}',
+    status: 400,
+    code: 'EMPTY_BODY',
+    field: 'body',
+    json: {},
+  },
+  {
+    id: 'M09',
+    name: 'Отсутствует обязательное поле name',
+    status: 400,
+    code: 'VALIDATION_ERROR',
+    field: 'name',
+    json: { email: 'noname@test.local', age: 25 },
+  },
+  {
+    id: 'M10',
+    name: 'Отсутствует обязательное поле email',
+    status: 400,
+    code: 'VALIDATION_ERROR',
+    field: 'email',
+    json: { name: 'Безымянный', age: 25 },
+  },
+  {
+    id: 'M11',
+    name: 'Отсутствует обязательное поле age',
+    status: 400,
+    code: 'VALIDATION_ERROR',
+    field: 'age',
+    json: { name: 'Без возраста', email: 'noage@test.local' },
+  },
+
+  // --- НЕГАТИВНЫЕ ТЕСТ-КЕЙСЫ: ВАЛИДАЦИЯ NAME ---
+  {
+    id: 'M12',
+    name: 'Имя состоит из пустой строки',
+    status: 400,
+    code: 'VALIDATION_ERROR',
+    field: 'name',
+    json: { name: '', email: 'empty_name@test.local', age: 25 },
+  },
+  {
+    id: 'M13',
+    name: 'Имя слишком короткое (1 символ, меньше минимума 2)',
+    status: 400,
+    code: 'VALIDATION_ERROR',
+    field: 'name',
+    json: { name: 'А', email: 'short_name@test.local', age: 25 },
+  },
+  {
+    id: 'M14',
+    name: 'Имя слишком длинное (51 символ, больше максимума 50)',
+    status: 400,
+    code: 'VALIDATION_ERROR',
+    field: 'name',
+    json: { name: 'А'.repeat(51), email: 'long_name@test.local', age: 25 },
+  },
+  {
+    id: 'M15',
+    name: 'Имя передано числом вместо строки',
+    status: 400,
+    code: 'VALIDATION_ERROR',
+    field: 'name',
+    json: { name: 12345, email: 'number_name@test.local', age: 25 },
+  },
+
+  // --- НЕГАТИВНЫЕ ТЕСТ-КЕЙСЫ: ВАЛИДАЦИЯ EMAIL ---
+  {
+    id: 'M16',
+    name: 'Email не содержит символ @',
+    status: 400,
+    code: 'VALIDATION_ERROR',
+    field: 'email',
+    json: { name: 'Тест', email: 'invalid-email-at-test.local', age: 25 },
+  },
+  {
+    id: 'M17',
+    name: 'Email не содержит доменную зону',
+    status: 400,
+    code: 'VALIDATION_ERROR',
+    field: 'email',
+    json: { name: 'Тест', email: 'user@nodomain', age: 25 },
+  },
+
+  // --- НЕГАТИВНЫЕ ТЕСТ-КЕЙСЫ: ВАЛИДАЦИЯ AGE ---
+  {
+    id: 'M18',
+    name: 'Возраст передан строкой вместо числа',
+    status: 400,
+    code: 'VALIDATION_ERROR',
+    field: 'age',
+    json: { name: 'Тест', email: 'str_age@test.local', age: 'twenty' },
+  },
+  {
+    id: 'M19',
+    name: 'Возраст меньше допустимого минимума (0 лет)',
+    status: 400,
+    code: 'VALIDATION_ERROR',
+    field: 'age',
+    json: { name: 'Тест', email: 'zero_age@test.local', age: 0 },
+  },
+  {
+    id: 'M20',
+    name: 'Возраст больше допустимого максимума (121 год)',
+    status: 400,
+    code: 'VALIDATION_ERROR',
+    field: 'age',
+    json: { name: 'Тест', email: 'too_old@test.local', age: 121 },
+  },
+  {
+    id: 'M21',
+    name: 'Возраст является дробным числом (25.5)',
+    status: 400,
+    code: 'VALIDATION_ERROR',
+    field: 'age',
+    json: { name: 'Тест', email: 'float_age@test.local', age: 25.5 },
+  },
+
+  // --- НЕГАТИВНЫЕ ТЕСТ-КЕЙСЫ: ЗАГОЛОВКИ, СИНТАКСИС, КОНФЛИКТ ---
+  {
+    id: 'M22',
+    name: 'Неподдерживаемый Content-Type text/plain',
+    status: 400,
+    code: 'UNSUPPORTED_MEDIA_TYPE',
+    field: 'headers.content-type',
+    raw: 'name=Test&email=test@test.local&age=25',
+    contentType: 'text/plain',
+  },
+  {
+    id: 'M23',
+    name: 'Повреждённый синтаксис JSON в теле запроса',
+    status: 400,
+    code: 'INVALID_JSON',
+    field: 'body',
+    raw: '{ "name": "Broken", "email": ',
+    contentType: 'application/json',
+  },
+  {
+    id: 'M24',
+    name: 'Конфликт: дублирование email существующего пользователя',
+    status: 409,
+    code: 'CONFLICT',
+    field: 'email',
+    json: { name: 'Клон', email: 'user1@example.com', age: 25 },
+  },
+];

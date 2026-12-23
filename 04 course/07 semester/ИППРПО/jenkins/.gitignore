@@ -1,0 +1,5 @@
+projects/lab08_deploy/
+projects/lab09_deploy/
+**/target/
+**/.idea/
+**/.mvn/

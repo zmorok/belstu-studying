@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ApiGateway/ApiGateway.csproj" />
+  <Project Path="TDWA05-01/TDWA05-01.csproj" />
+</Solution>

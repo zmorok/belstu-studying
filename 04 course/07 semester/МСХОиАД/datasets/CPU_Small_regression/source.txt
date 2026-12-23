@@ -1,0 +1,20 @@
+Название:
+CPU Small (Computer Activity - CompAct(s))
+
+Тип задачи:
+Регрессия (Основной)
+
+Официальная страница:
+https://www.openml.org/d/227
+
+Прямая ссылка на исходный файл:
+https://openml.org/data/v1/download/3664/cpu_small.arff
+
+Дата подготовки:
+2026-11-10
+
+Исходный файл:
+raw\cpu_small.arff
+
+Рабочий файл:
+dataset.csv

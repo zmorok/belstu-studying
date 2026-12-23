@@ -1,0 +1,50 @@
+﻿@{
+    ViewBag.Title = "Главная";
+}
+
+<div class="jumbotron">
+    <h1>
+        Добро пожаловать в домен
+        @ViewBag.Domain, @ViewBag.Username!
+    </h1>
+
+    <p>
+        Интранет-портал организации.
+        Авторизация через Active Directory.
+    </p>
+</div>
+
+@if (ViewBag.Error != null)
+{
+    <div style="color:red;">
+        @ViewBag.Error
+    </div>
+}
+
+@if (ViewBag.UserList != null)
+{
+    <h2>Пользователи Active Directory</h2>
+
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>ФИО</th>
+                <th>Логин</th>
+                <th>Телефон</th>
+                <th>E-mail</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var user in ViewBag.UserList)
+            {
+                <tr>
+                    <td>@user.Username</td>
+                    <td>@user.Login</td>
+                    <td>@user.Phone</td>
+                    <td>@user.Email</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

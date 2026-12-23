@@ -1,0 +1,242 @@
+ИППРПО — История локальных Git-репозиториев (lab04–lab09)
+========================================================
+
+=== lab04 (10 commits) ===
+Remotes:
+origin	https://github.com/zmorok/lab04-ipprpo.git (fetch)
+origin	https://github.com/zmorok/lab04-ipprpo.git (push)
+Commits:
+a08f2aa 2026-10-19 New Test - Fix
+71fbbe4 2026-10-19 New Test - Failure
+6a203f4 2026-10-19 New Test - Success
+78929ed 2026-10-19 Fixed Jenkinsfile
+510add5 2026-10-19 TestFix
+e1c896c 2026-10-19 TestFailure
+ea980ad 2026-10-19 2 in OrderService
+662ebfb 2026-10-19 1 in OrderService
+440243c 2026-10-19 testMethod in OrderService
+2f909d7 2026-10-19 initial lab04's commit
+
+=== lab05 (22 commits) ===
+Remotes:
+origin	https://github.com/zmorok/lab05-ipprpo.git (fetch)
+origin	https://github.com/zmorok/lab05-ipprpo.git (push)
+Commits:
+99292f4 2026-11-03 Success - test with checkstyle
+fe9eb11 2026-11-03 Failure - test with checkstyle
+8696564 2026-11-01 Success - triggering checkstyle
+271c95d 2026-11-01 Failure - triggering checkstyle
+d90586d 2026-11-01 Removed unnecessary stage
+c50ff6c 2026-11-01 Added steps for scm and checkstyle
+0636219 2026-11-01 Fixed logback.xml
+871a2ff 2026-11-01 Added test for logger
+fe7cd02 2026-11-01 Added logger to OrderService
+6a512a3 2026-11-01 Added logback.xml
+e437d44 2026-11-01 Fixed OrderRepository for checkstyle success
+e35c759 2026-11-01 Added checkstyle.xml
+a08f2aa 2026-10-19 New Test - Fix
+71fbbe4 2026-10-19 New Test - Failure
+6a203f4 2026-10-19 New Test - Success
+78929ed 2026-10-19 Fixed Jenkinsfile
+510add5 2026-10-19 TestFix
+e1c896c 2026-10-19 TestFailure
+ea980ad 2026-10-19 2 in OrderService
+662ebfb 2026-10-19 1 in OrderService
+440243c 2026-10-19 testMethod in OrderService
+2f909d7 2026-10-19 initial lab04's commit
+
+=== lab06 (29 commits) ===
+Remotes:
+origin	https://github.com/zmorok/lab06-ipprpo.git (fetch)
+origin	https://github.com/zmorok/lab06-ipprpo.git (push)
+Commits:
+b96a25b 2026-11-16 Improved Main.java
+75203df 2026-11-16 Added individual metrics
+ef5ac2a 2026-11-16 Main.java port for Prometheus
+e02f047 2026-11-16 Main.java for HttpServer metrics
+a791f90 2026-11-16 Fixed format strings
+193916a 2026-11-16 Added Metrics in OrderService
+1d7302f 2026-11-16 Initial lab06 commit
+99292f4 2026-11-03 Success - test with checkstyle
+fe9eb11 2026-11-03 Failure - test with checkstyle
+8696564 2026-11-01 Success - triggering checkstyle
+271c95d 2026-11-01 Failure - triggering checkstyle
+d90586d 2026-11-01 Removed unnecessary stage
+c50ff6c 2026-11-01 Added steps for scm and checkstyle
+0636219 2026-11-01 Fixed logback.xml
+871a2ff 2026-11-01 Added test for logger
+fe7cd02 2026-11-01 Added logger to OrderService
+6a512a3 2026-11-01 Added logback.xml
+e437d44 2026-11-01 Fixed OrderRepository for checkstyle success
+e35c759 2026-11-01 Added checkstyle.xml
+a08f2aa 2026-10-19 New Test - Fix
+71fbbe4 2026-10-19 New Test - Failure
+6a203f4 2026-10-19 New Test - Success
+78929ed 2026-10-19 Fixed Jenkinsfile
+510add5 2026-10-19 TestFix
+e1c896c 2026-10-19 TestFailure
+ea980ad 2026-10-19 2 in OrderService
+662ebfb 2026-10-19 1 in OrderService
+440243c 2026-10-19 testMethod in OrderService
+2f909d7 2026-10-19 initial lab04's commit
+
+=== lab07 (36 commits) ===
+Remotes:
+origin	https://github.com/zmorok/lab07-ipprpo.git (fetch)
+origin	https://github.com/zmorok/lab07-ipprpo.git (push)
+Commits:
+df231fb 2026-12-07 invokeBuild
+aa69f59 2026-11-30 Jenkins Credentials in Jenkinsfile
+7deaf3d 2026-11-30 demo class to test config
+e1570c6 2026-11-30 config props in OrderService
+b8416b2 2026-11-30 Added ApplicationConfig.java
+a2a5a35 2026-11-30 Added configs
+8bc604a 2026-11-30 initial lab07's commit
+b96a25b 2026-11-16 Improved Main.java
+75203df 2026-11-16 Added individual metrics
+ef5ac2a 2026-11-16 Main.java port for Prometheus
+e02f047 2026-11-16 Main.java for HttpServer metrics
+a791f90 2026-11-16 Fixed format strings
+193916a 2026-11-16 Added Metrics in OrderService
+1d7302f 2026-11-16 Initial lab06 commit
+99292f4 2026-11-03 Success - test with checkstyle
+fe9eb11 2026-11-03 Failure - test with checkstyle
+8696564 2026-11-01 Success - triggering checkstyle
+271c95d 2026-11-01 Failure - triggering checkstyle
+d90586d 2026-11-01 Removed unnecessary stage
+c50ff6c 2026-11-01 Added steps for scm and checkstyle
+0636219 2026-11-01 Fixed logback.xml
+871a2ff 2026-11-01 Added test for logger
+fe7cd02 2026-11-01 Added logger to OrderService
+6a512a3 2026-11-01 Added logback.xml
+e437d44 2026-11-01 Fixed OrderRepository for checkstyle success
+e35c759 2026-11-01 Added checkstyle.xml
+a08f2aa 2026-10-19 New Test - Fix
+71fbbe4 2026-10-19 New Test - Failure
+6a203f4 2026-10-19 New Test - Success
+78929ed 2026-10-19 Fixed Jenkinsfile
+510add5 2026-10-19 TestFix
+e1c896c 2026-10-19 TestFailure
+ea980ad 2026-10-19 2 in OrderService
+662ebfb 2026-10-19 1 in OrderService
+440243c 2026-10-19 testMethod in OrderService
+2f909d7 2026-10-19 initial lab04's commit
+
+=== lab08 (48 commits) ===
+Remotes:
+origin	https://github.com/zmorok/lab08-ipprpo.git (fetch)
+origin	https://github.com/zmorok/lab08-ipprpo.git (push)
+Commits:
+62cb173 2026-12-15 fix demo
+d1a9a4e 2026-12-15 test fake fail
+0c73c12 2026-12-15 test Run and Deploy
+6b3762b 2026-12-15 fix test
+8786bb9 2026-12-15 error in test for init Deploy
+1e1c93b 2026-12-14 disable maven colors in Jenkinsfile
+859662e 2026-12-14 simplify Jenkinsfile
+a2fc71e 2026-12-14 DEPLOY_DIR parameter in Jenkinsfile
+830ed9b 2026-12-07 Deploy and rollback in Jenkinsfile
+29fc723 2026-12-07 update logback and gitignore
+a960a89 2026-12-07 smoke checks in ConfigDemo
+6b7fc92 2026-12-07 initial lab08's commit
+df231fb 2026-12-07 invokeBuild
+aa69f59 2026-11-30 Jenkins Credentials in Jenkinsfile
+7deaf3d 2026-11-30 demo class to test config
+e1570c6 2026-11-30 config props in OrderService
+b8416b2 2026-11-30 Added ApplicationConfig.java
+a2a5a35 2026-11-30 Added configs
+8bc604a 2026-11-30 initial lab07's commit
+b96a25b 2026-11-16 Improved Main.java
+75203df 2026-11-16 Added individual metrics
+ef5ac2a 2026-11-16 Main.java port for Prometheus
+e02f047 2026-11-16 Main.java for HttpServer metrics
+a791f90 2026-11-16 Fixed format strings
+193916a 2026-11-16 Added Metrics in OrderService
+1d7302f 2026-11-16 Initial lab06 commit
+99292f4 2026-11-03 Success - test with checkstyle
+fe9eb11 2026-11-03 Failure - test with checkstyle
+8696564 2026-11-01 Success - triggering checkstyle
+271c95d 2026-11-01 Failure - triggering checkstyle
+d90586d 2026-11-01 Removed unnecessary stage
+c50ff6c 2026-11-01 Added steps for scm and checkstyle
+0636219 2026-11-01 Fixed logback.xml
+871a2ff 2026-11-01 Added test for logger
+fe7cd02 2026-11-01 Added logger to OrderService
+6a512a3 2026-11-01 Added logback.xml
+e437d44 2026-11-01 Fixed OrderRepository for checkstyle success
+e35c759 2026-11-01 Added checkstyle.xml
+a08f2aa 2026-10-19 New Test - Fix
+71fbbe4 2026-10-19 New Test - Failure
+6a203f4 2026-10-19 New Test - Success
+78929ed 2026-10-19 Fixed Jenkinsfile
+510add5 2026-10-19 TestFix
+e1c896c 2026-10-19 TestFailure
+ea980ad 2026-10-19 2 in OrderService
+662ebfb 2026-10-19 1 in OrderService
+440243c 2026-10-19 testMethod in OrderService
+2f909d7 2026-10-19 initial lab04's commit
+
+=== lab09 (58 commits) ===
+Remotes:
+origin	https://github.com/zmorok/lab09-ipprpo.git (fetch)
+origin	https://github.com/zmorok/lab09-ipprpo.git (push)
+Commits:
+60e75da 2026-12-15 fixed reliability test
+b78792b 2026-12-15 delta covers 710 with 20.001 in reliability test
+52c634c 2026-12-15 error 710 in reliability test
+6981edb 2026-12-15 fix delta in reliability test
+0075f66 2026-12-15 big delta in reliability test
+c8f0095 2026-12-15 press Enter to continue...
+959c3d0 2026-12-15 get env info and clear terminal
+4ca1947 2026-12-14 Remove extra echo in Reliability Testing stage
+207737e 2026-12-14 Log concise error messages in OrderService
+4ab582b 2026-12-14 Added Reliability Testing stage in Jenkinsfile
+4ab9953 2026-12-14 Updated Main.java with failure simulation scenarios
+0ce22e3 2026-12-14 Added OrderReliabilityTest
+17b16cf 2026-12-14 Improved validation, logging and error metrics in OrderService
+70e1670 2026-12-14 Added NotificationService classes
+e6f1a72 2026-12-14 initial lab09's commit
+1e1c93b 2026-12-14 disable maven colors in Jenkinsfile
+859662e 2026-12-14 simplify Jenkinsfile
+a2fc71e 2026-12-14 DEPLOY_DIR parameter in Jenkinsfile
+830ed9b 2026-12-07 Deploy and rollback in Jenkinsfile
+29fc723 2026-12-07 update logback and gitignore
+a960a89 2026-12-07 smoke checks in ConfigDemo
+6b7fc92 2026-12-07 initial lab08's commit
+df231fb 2026-12-07 invokeBuild
+aa69f59 2026-11-30 Jenkins Credentials in Jenkinsfile
+7deaf3d 2026-11-30 demo class to test config
+e1570c6 2026-11-30 config props in OrderService
+b8416b2 2026-11-30 Added ApplicationConfig.java
+a2a5a35 2026-11-30 Added configs
+8bc604a 2026-11-30 initial lab07's commit
+b96a25b 2026-11-16 Improved Main.java
+75203df 2026-11-16 Added individual metrics
+ef5ac2a 2026-11-16 Main.java port for Prometheus
+e02f047 2026-11-16 Main.java for HttpServer metrics
+a791f90 2026-11-16 Fixed format strings
+193916a 2026-11-16 Added Metrics in OrderService
+1d7302f 2026-11-16 Initial lab06 commit
+99292f4 2026-11-03 Success - test with checkstyle
+fe9eb11 2026-11-03 Failure - test with checkstyle
+8696564 2026-11-01 Success - triggering checkstyle
+271c95d 2026-11-01 Failure - triggering checkstyle
+d90586d 2026-11-01 Removed unnecessary stage
+c50ff6c 2026-11-01 Added steps for scm and checkstyle
+0636219 2026-11-01 Fixed logback.xml
+871a2ff 2026-11-01 Added test for logger
+fe7cd02 2026-11-01 Added logger to OrderService
+6a512a3 2026-11-01 Added logback.xml
+e437d44 2026-11-01 Fixed OrderRepository for checkstyle success
+e35c759 2026-11-01 Added checkstyle.xml
+a08f2aa 2026-10-19 New Test - Fix
+71fbbe4 2026-10-19 New Test - Failure
+6a203f4 2026-10-19 New Test - Success
+78929ed 2026-10-19 Fixed Jenkinsfile
+510add5 2026-10-19 TestFix
+e1c896c 2026-10-19 TestFailure
+ea980ad 2026-10-19 2 in OrderService
+662ebfb 2026-10-19 1 in OrderService
+440243c 2026-10-19 testMethod in OrderService
+2f909d7 2026-10-19 initial lab04's commit
+

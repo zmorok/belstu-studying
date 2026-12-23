@@ -1,0 +1,4 @@
+﻿Тип;Сообщение;Байт;Бит с заголовком
+Короткое;OK;2;32
+Среднее;Secret message 2026;19;168
+Длинное;Confidential payload for comparative steganography test 2026;60;496
