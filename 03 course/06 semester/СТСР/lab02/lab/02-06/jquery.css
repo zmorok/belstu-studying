@@ -1,0 +1,15 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 24px;
+}
+
+.box {
+  padding: 12px 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+.muted {
+  color: #666;
+}

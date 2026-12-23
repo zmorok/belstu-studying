@@ -1,0 +1,20 @@
+{
+	"name": "lab16-01-graphql-mssql",
+	"version": "1.0.0",
+	"description": "Лабораторная работа 16: GraphQL HTTP-сервер на Node.js и MSSQL",
+	"main": "src/server.js",
+	"scripts": {
+		"start": "node src/server.js",
+		"dev": "nodemon src/server.js"
+	},
+	"dependencies": {
+		"graphql": "^15.10.1",
+		"mssql": "^11.0.1"
+	},
+	"devDependencies": {
+		"nodemon": "^3.1.9"
+	},
+	"engines": {
+		"node": ">=18"
+	}
+}

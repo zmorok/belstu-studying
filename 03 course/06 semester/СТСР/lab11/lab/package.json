@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "rpc-websockets": "^9.3.8",
+    "ws": "^8.20.0"
+  }
+}

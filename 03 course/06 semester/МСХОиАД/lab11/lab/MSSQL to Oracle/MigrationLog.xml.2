@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<log>
+<record>
+  <date>2026-04-27T19:14:22.443678400Z</date>
+  <nanos>678400</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>SEVERE</level>
+  <class>oracle.dbtools.migration.workbench.core.logging.MigrationLogUtil</class>
+  <message>Capture
+Enterprise Capture
+Capture failed</message>
+  <param>oracle.dbtools.migration.workbench.core.ui.FullMigrateTask.doOnlineEnterpriseCapture(FullMigrateTask.java:765)</param>
+  <param>oracle.dbtools.migration.workbench.core.ui.FullMigrateTask.doCapture(FullMigrateTask.java:608)</param>
+  <param>oracle.dbtools.migration.workbench.core.ui.FullMigrateTask.doMaskBasedActions(FullMigrateTask.java:407)</param>
+  <param>oracle.dbtools.migration.workbench.core.ui.FullMigrateTask.doWork(FullMigrateTask.java:321)</param>
+  <param>oracle.dbtools.migration.workbench.core.ui.FullMigrateTask.doWork(FullMigrateTask.java:154)</param>
+  <param>oracle.dbtools.raptor.backgroundTask.RaptorTask.call(RaptorTask.java:204)</param>
+  <param>java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)</param>
+  <param>oracle.dbtools.raptor.backgroundTask.RaptorTaskManager$RaptorFutureTask.run(RaptorTaskManager.java:798)</param>
+  <param>java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)</param>
+  <param>java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)</param>
+  <param>java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)</param>
+  <param>java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)</param>
+  <param>java.base/java.lang.Thread.run(Thread.java:1575)</param>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@40ccde7b</param>
+  <exception>
+    <message>oracle.dbtools.migration.workbench.core.ui.FullMigrateTask$FullMigrateTaskException: Capture
+Enterprise Capture
+Capture failed</message>
+    <frame>
+      <class>oracle.dbtools.migration.workbench.core.ui.FullMigrateTask</class>
+      <line>765</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.migration.workbench.core.ui.FullMigrateTask</class>
+      <line>608</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.migration.workbench.core.ui.FullMigrateTask</class>
+      <line>407</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.migration.workbench.core.ui.FullMigrateTask</class>
+      <line>321</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.migration.workbench.core.ui.FullMigrateTask</class>
+      <line>154</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.raptor.backgroundTask.RaptorTask</class>
+      <line>204</line>
+    </frame>
+    <frame>
+      <class>java.util.concurrent.FutureTask</class>
+      <line>317</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.raptor.backgroundTask.RaptorTaskManager$RaptorFutureTask</class>
+      <line>798</line>
+    </frame>
+    <frame>
+      <class>java.util.concurrent.Executors$RunnableAdapter</class>
+      <line>572</line>
+    </frame>
+    <frame>
+      <class>java.util.concurrent.FutureTask</class>
+      <line>317</line>
+    </frame>
+    <frame>
+      <class>java.util.concurrent.ThreadPoolExecutor</class>
+      <line>1144</line>
+    </frame>
+    <frame>
+      <class>java.util.concurrent.ThreadPoolExecutor$Worker</class>
+      <line>642</line>
+    </frame>
+    <frame>
+      <class>java.lang.Thread</class>
+      <line>1575</line>
+    </frame>
+  </exception>
+
+</record>
+<record>
+  <date>2026-04-27T19:14:22.465985100Z</date>
+  <nanos>985100</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.workbench.core.ui.FullMigrateTask</class>
+  <message>Error:ORA-00604: Ошибка на рекурсивном уровне SQL 2. Проверьте последующие ошибки.
+ORA-01013: Пользователь запросил отмены текущей операции.
+ORA-06512: на  "MIG_REPO.SS2K5ALLPLATFORM", line 906
+ORA-06512: на  "MIG_REPO.SS2K5ALLPLATFORM", line 3052
+ORA-06512: на  "MIG_REPO.SS2K5ALLPLATFORM", line 3286
+ORA-06512: на  line 1
+
+https://docs.oracle.com/error-help/db/ora-00604/: FAILED : Database Migration : FAILED</message>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@6bebe4af</param>
+
+</record>

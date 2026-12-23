@@ -1,0 +1,58 @@
+DSZ - RESOURCE
+KMN - CA
+
+1. KMN:
+делает свой ca_kmn.key и ca_kmn.crt
+KMN даст DSZ - ca_kmn.crt
+
+2. DSZ:
+делает свой приватный ключ .\res\resource_dsz.key
+openssl genrsa -out .\res\resource_dsz.key 2048
+
+создаёт конфиг запроса .\res\resource_dsz.cnf
+```
+[ req ]
+default_bits = 2048
+prompt = no
+default_md = sha256
+distinguished_name = dn
+req_extensions = req_ext
+
+[ dn ]
+CN = RS-LAB22-DSZ
+                                                                            
+[ req_ext ]
+subjectAltName = @alt_names
+
+[ alt_names ]
+DNS.1 = LAB22-DSZ
+DNS.2 = DSZ
+```
+
+создаю csr-запрос, который потом отправляется KMN (.\res\resource_dsz.csr)
+openssl req -new -key .\res\resource_dsz.key -out .\res\resource_dsz.csr -config .\res\resource_dsz.cnf
+
+3. KMN:
+получив csr-запрос от DSZ, создаёт resource_dsz_ext.cnf
+
+```
+authorityKeyIdentifier=keyid,issuer
+basicConstraints=CA:FALSE
+keyUsage=digitalSignature,keyEncipherment
+extendedKeyUsage=serverAuth
+subjectAltName=@alt_names
+
+[alt_names]
+DNS.1=LAB22-DSZ
+DNS.2=DSZ
+```
+
+после подписывает csr от DSZ своим CA:
+openssl x509 -req -in .\resource_dsz.csr -CA .\ca_kmn.crt -CAkey .\ca_kmn.key -CAcreateserial -out .\resource_dsz.crt -days 365 -sha256 -extfile .\resource_dsz_ext.cnf
+
+после KMN отдаёт DSZ два файла:
+resource_dsz.crt
+ca_kmn.crt
+
+resource_dsz.crt - серверный сертификат. Его будет использовать Node.js HTTPS-сервер.
+ca_kmn.crt - сертификат CA напарника. Его надо импортировать в доверенные центры сертификации, чтобы браузер доверял resource_dsz.crt.

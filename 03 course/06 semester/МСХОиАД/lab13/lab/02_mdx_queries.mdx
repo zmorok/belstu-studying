@@ -1,0 +1,48 @@
+﻿-- 1 
+SELECT
+    { [Measures].[Service Count], [Measures].[Price Value] } ON COLUMNS,
+    [Dim City].[City Name].[City Name].Members ON ROWS
+FROM [RealtorView];
+
+-- 2
+WITH MEMBER [Measures].[Avg Price] AS
+    IIF( -- IIF(clause, true, false)
+        [Measures].[Service Count] = 0,
+        NULL,
+        [Measures].[Price Value] / [Measures].[Service Count]
+    ), 
+    FORMAT_STRING = "0.00"
+SELECT
+    [Measures].[Avg Price] ON COLUMNS,
+    [Dim Type].[Type Name].[Type Name].Members ON ROWS
+FROM [RealtorView];
+
+-- 3 численная
+WITH MEMBER [Measures].[Rounded Avg Price] AS
+    Round([Measures].[Price Value] / [Measures].[Service Count], 2)
+SELECT
+    [Measures].[Rounded Avg Price] ON COLUMNS,
+    FILTER(
+        [Dim Type].[Type Name].[Type Name].Members,
+        [Measures].[Rounded Avg Price] > 200
+    ) ON ROWS
+FROM [RealtorView];
+
+-- 4 строковая
+WITH MEMBER [Measures].[City Upper Name] AS
+    UCase([Dim City].[City Name].CurrentMember.Name)
+SELECT
+    { [Measures].[City Upper Name], [Measures].[Service Count]} ON COLUMNS,
+    [Dim City].[City Name].[City Name].Members ON ROWS
+FROM [RealtorView];
+
+-- 5 иерархия
+SELECT
+    { [Measures].[Service Count], [Measures].[Price Value]} ON COLUMNS,
+    Descendants([Dim Date].[Calendar].[(All)], [Dim Date].[Calendar].[Month Name]) ON ROWS
+FROM [RealtorView];
+
+
+SELECT
+    [Measures].Members ON COLUMNS
+FROM [RealtorView];

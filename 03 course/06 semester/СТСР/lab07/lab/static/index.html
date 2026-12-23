@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <title>07-01 Static Server Demo</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+  <h2>Изображение PNG</h2>
+  <img src="/img/picture.png" alt="Пример изображения" width="300">
+
+  <h2>Видео MP4</h2>
+  <video controls width="400">
+    <source src="/video/demo.mp4" type="video/mp4">
+    Ваш браузер не поддерживает видео.
+  </video>
+
+  <h2>Документ DOCX</h2>
+  <a href="/docs/sample.docx" download>Скачать DOCX файл</a>
+
+  <h2>JSON данные</h2>
+  <pre id="json-output">Загрузка JSON...</pre>
+
+  <h2>XML данные</h2>
+  <pre id="xml-output">Загрузка XML...</pre>
+
+  <script src="/js/script.js"></script>
+</body>
+
+</html>

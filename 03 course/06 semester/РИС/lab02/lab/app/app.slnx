@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="client/client.vcxproj" Id="3040b166-86ba-4aec-b4ea-b6e79cce054f" />
+  <Project Path="coordinator/coordinator.vcxproj" Id="ef18a845-9385-49a9-b600-1297cf25c5e9" />
+  <Project Path="dfs_reader/dfs_reader.vcxproj" Id="ee211083-5f33-401c-9ee4-e3819de8c049" />
+  <Project Path="dfs_writer/dfs_writer.vcxproj" Id="eb30607d-bbc7-422a-ab24-d2e8a36902fd" />
+</Solution>

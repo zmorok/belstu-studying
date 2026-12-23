@@ -1,0 +1,145 @@
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="870eb144-099f-49ec-a697-43ac8a37cd95" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>RealtorView</ID>
+  <Name>RealtorView</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+      <Value></Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts xmlns="">
+          <Diagram>
+            <Name>_ALL_TABLES_</Name>
+            <DiagramLayout />
+            <ShowRelationshipNames>False</ShowRelationshipNames>
+            <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
+            <DiagramViewPortLeft>0</DiagramViewPortLeft>
+            <DiagramViewPortTop>0</DiagramViewPortTop>
+            <DiagramBoundingLeft>0</DiagramBoundingLeft>
+            <DiagramBoundingTop>0</DiagramBoundingTop>
+            <DiagramZoom>100</DiagramZoom>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>localhost_RDATA</DataSourceID>
+  <Schema>
+    <xs:schema id="RealtorView" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="RealtorView" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="25955dd9-d8f9-443c-abff-dcbbe3059563">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="dbo_DimCity" msprop:DbTableName="DimCity" msprop:FriendlyName="DimCity" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="e15b2d19-c60d-43bd-ae68-6f86db739409">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="CityKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="CityKey" msprop:DbColumnName="CityKey" msprop:design-time-name="ee899bc5-d48d-4934-ae96-96ac9bc30218" type="xs:int" />
+                  <xs:element name="CityName" msprop:FriendlyName="CityName" msprop:DbColumnName="CityName" msprop:design-time-name="a9102013-eed5-492e-ba78-7feb6306d0e1">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimDate" msprop:DbTableName="DimDate" msprop:FriendlyName="DimDate" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="7454a67e-289a-4790-9877-d45c56166956">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="DateKey" msprop:FriendlyName="DateKey" msprop:DbColumnName="DateKey" msprop:design-time-name="77a1770e-172a-4d08-8454-31e687c07653" type="xs:int" />
+                  <xs:element name="FullDate" msprop:FriendlyName="FullDate" msprop:DbColumnName="FullDate" msprop:design-time-name="3de21422-fdb2-4939-bbef-03f49fae006a">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Year" msprop:FriendlyName="Year" msprop:DbColumnName="Year" msprop:design-time-name="f2918e40-9361-4b91-8542-a216206e59df" type="xs:int" />
+                  <xs:element name="Month" msprop:FriendlyName="Month" msprop:DbColumnName="Month" msprop:design-time-name="017fd091-532f-4c2d-a435-3f5edd8be5d4" type="xs:int" />
+                  <xs:element name="MonthName" msprop:FriendlyName="MonthName" msprop:DbColumnName="MonthName" msprop:design-time-name="1d08c961-3424-49f4-8233-084a3b5e6766">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimType" msprop:DbTableName="DimType" msprop:FriendlyName="DimType" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="d2b08aec-125a-4698-835a-4c2c6f72ff6a">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="TypeKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="TypeKey" msprop:DbColumnName="TypeKey" msprop:design-time-name="808381e2-63d0-46cf-b138-e949b3d53877" type="xs:int" />
+                  <xs:element name="TypeName" msprop:FriendlyName="TypeName" msprop:DbColumnName="TypeName" msprop:design-time-name="b8d52234-4693-4d06-810d-740b9af42fc8">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_FactServices" msprop:DbTableName="FactServices" msprop:FriendlyName="FactServices" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="834f18b6-0eaa-410e-9fe6-368e15f59883">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ServiceKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="ServiceKey" msprop:DbColumnName="ServiceKey" msprop:design-time-name="9a7d0b3f-5476-4aa1-af71-1e7467dbfd63" type="xs:int" />
+                  <xs:element name="CityKey" msprop:FriendlyName="CityKey" msprop:DbColumnName="CityKey" msprop:design-time-name="0a7df097-60a0-49cd-9161-50ce66a8f3cf" type="xs:int" />
+                  <xs:element name="TypeKey" msprop:FriendlyName="TypeKey" msprop:DbColumnName="TypeKey" msprop:design-time-name="1c7e2b2e-f485-4da3-8544-4263cc290b21" type="xs:int" />
+                  <xs:element name="DateKey" msprop:FriendlyName="DateKey" msprop:DbColumnName="DateKey" msprop:design-time-name="14cd2b39-4203-4241-81dc-f5e3d26daa50" type="xs:int" />
+                  <xs:element name="PriceValue" msprop:FriendlyName="PriceValue" msprop:DbColumnName="PriceValue" msprop:design-time-name="59875ba2-2dbc-42f1-bb31-76e849232330" type="xs:decimal" />
+                  <xs:element name="ServiceCount" msprop:FriendlyName="ServiceCount" msprop:DbColumnName="ServiceCount" msprop:design-time-name="bc457d38-16ed-4dab-9a3d-ba0e181398d3" type="xs:int" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+        <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimCity" />
+          <xs:field xpath="CityKey" />
+        </xs:unique>
+        <xs:unique name="dbo_DimDate_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimDate" />
+          <xs:field xpath="DateKey" />
+        </xs:unique>
+        <xs:unique name="dbo_DimType_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimType" />
+          <xs:field xpath="TypeKey" />
+        </xs:unique>
+        <xs:unique name="dbo_FactServices_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_FactServices" />
+          <xs:field xpath="ServiceKey" />
+        </xs:unique>
+        <xs:keyref name="FK_FactServices_DimCity" refer="Constraint1">
+          <xs:selector xpath=".//dbo_FactServices" />
+          <xs:field xpath="CityKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactServices_DimType" refer="dbo_DimType_Constraint1">
+          <xs:selector xpath=".//dbo_FactServices" />
+          <xs:field xpath="TypeKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactServices_DimDate" refer="dbo_DimDate_Constraint1">
+          <xs:selector xpath=".//dbo_FactServices" />
+          <xs:field xpath="DateKey" />
+        </xs:keyref>
+      </xs:element>
+    </xs:schema>
+    <RealtorView xmlns="" />
+  </Schema>
+</DataSourceView>

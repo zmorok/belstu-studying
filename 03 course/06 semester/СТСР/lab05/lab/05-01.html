@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторная работа 4</title>
+  <link rel="stylesheet" href="./css.css" />
+</head>
+
+<body>
+
+  <div class="block select">
+    <h1>Список строк:</h1>
+    <button id="get_btn">Получить</button>
+    <div id="get_result"></div>
+    <script>
+      let body = document.getElementById('get_result')
+      let btn = document.getElementById('get_btn')
+
+
+
+      async function Get() {
+        body.innerHTML = ''
+        let html = `
+                  <table border="1" cellpadding="6" cellspacing="0"><thead><tr><th>ID</th><th>Name</th><th>Bday</th></tr></thead><tbody>
+                        `
+
+        const res = await fetch('/api/db', { headers: { 'content-type': 'application/json; charset=utf-8', 'accept': 'application/json; charset=utf-8' } })
+        const arr = await res.json()
+
+        for (let i = 0; i < arr.length; i++) {
+          html += `
+                    <tr>
+                      <td>${arr[i].id}</td>
+                      <td>${arr[i].name}</td>
+                      <td>${arr[i].bday}</td>
+                    </tr>
+                  `
+        }
+
+        html += `
+                    </tbody>
+                  </table>
+                `
+
+        body.innerHTML = html
+      }
+
+      btn.addEventListener('click', Get)
+    </script>
+  </div>
+  <div class="block insert">
+
+    <h2>Добавить:</h2>
+
+    <div id="obj_id">
+      <p>Идентификатор:</p>
+      <input id="input_post_id" type="number" />
+      <p>Имя:</p>
+      <input id="input_post_name" type="text" />
+      <p>Дата рождения:</p>
+      <input id="input_post_bday" type="text" />
+      <button id="post_btn">Отправить</button>
+      <div id="post_result"></div>
+      <script>
+        let idEl = document.getElementById('input_post_id')
+        let nameEl = document.getElementById('input_post_name')
+        let bdayEl = document.getElementById('input_post_bday')
+        let postBtn = document.getElementById('post_btn')
+        let postResult = document.getElementById('post_result')
+
+        async function Post() {
+          postResult.textContent = ''
+
+          console.log('id: ' + idEl.value)
+          console.log('name: ' + nameEl.value)
+          console.log('bday: ' + bdayEl.value)
+          const row = {
+            id: Number(idEl.value),
+            name: nameEl.value.trim(),
+            bday: bdayEl.value
+          }
+
+          if (!row.id || !row.name || !row.bday) {
+            postResult.textContent = 'Заполните id, name и bday'
+            return
+          }
+
+          try {
+            const res = await fetch('/api/db', {
+              method: 'POST',
+              headers: {
+                'content-type': 'application/json; charset=utf-8',
+                'accept': 'application/json; charset=utf-8'
+              },
+              body: JSON.stringify(row)
+            })
+
+            const created = await res.json()
+
+            document.getElementById('put_result').textContent = ''
+            postResult.textContent = `Добавлено: id=${created.id} | name=${created.name} | bday=${created.bday}`
+
+            idEl.value = ''
+            nameEl.value = ''
+            bdayEl.value = ''
+            Get()
+          } catch (e) {
+            postResult.textContent = 'Ошибка INSERT: ' + e.message
+          }
+        }
+
+        postBtn.addEventListener('click', Post)
+      </script>
+    </div>
+  </div>
+  <div class="block update">
+    <h2>Обновить:</h2>
+    <p>Идентификатор:</p>
+    <input id="input_put_id" type="number" />
+
+    <p>Новое имя:</p>
+    <input id="input_put_name" type="text" />
+
+    <p>Новая дата рождения:</p>
+    <input id="input_put_bday" type="text" />
+
+    <button id="put_btn">Обновить</button>
+    <div id="put_result"></div>
+
+    <script>
+      const putIdEl = document.getElementById('input_put_id')
+      const putNameEl = document.getElementById('input_put_name')
+      const putBdayEl = document.getElementById('input_put_bday')
+      const putBtn = document.getElementById('put_btn')
+      const putResult = document.getElementById('put_result')
+
+      async function Put() {
+        putResult.textContent = ''
+
+        const row = {
+          id: Number(putIdEl.value),
+          name: putNameEl.value.trim(),
+          bday: putBdayEl.value
+        }
+
+        if (!row.id || !row.name || !row.bday) {
+          putResult.textContent = 'Заполните id, name и bday'
+          return
+        }
+
+        try {
+          const res = await fetch('/api/db', {
+            method: 'PUT',
+            headers: {
+              'content-type': 'application/json; charset=utf-8',
+              'accept': 'application/json; charset=utf-8'
+            },
+            body: JSON.stringify(row)
+          })
+
+          const updated = await res.json()
+          document.getElementById('post_result').textContent = ``
+          putResult.textContent = `Обновлено: id=${updated.id} | name=${updated.name} | bday=${updated.bday}`
+
+          Get()
+        } catch (e) {
+          putResult.textContent = 'Ошибка UPDATE: ' + e.message
+        }
+      }
+
+      putBtn.addEventListener('click', Put)
+    </script>
+  </div>
+  <div class="block delete">
+    <h2>Удалить:</h2>
+
+    <p>Идентификатор:</p>
+    <input id="input_del_id" type="number" />
+
+    <button id="del_btn">Удалить</button>
+    <div id="del_result"></div>
+
+    <script>
+      const delIdEl = document.getElementById('input_del_id')
+      const delBtn = document.getElementById('del_btn')
+      const delResult = document.getElementById('del_result')
+
+      async function Del() {
+        delResult.textContent = ''
+
+        const id = Number(delIdEl.value)
+        if (!id) {
+          delResult.textContent = 'Введите id'
+          return
+        }
+
+        try {
+          const res = await fetch(`/api/db?id=${id}`, {
+            method: 'DELETE',
+            headers: {
+              'accept': 'application/json; charset=utf-8'
+            }
+          })
+
+          const removed = await res.json()
+
+          if (!removed) {
+            delResult.textContent = `Не найдено: id=${id}`
+          } else {
+            document.getElementById('post_result').textContent = ''
+            document.getElementById('put_result').textContent = ''
+
+            delResult.textContent = `Удалено: id=${removed.id} | name=${removed.name} | bday=${removed.bday}`
+            delIdEl.value = ''
+            Get()
+          }
+        } catch (e) {
+          delResult.textContent = 'Ошибка DELETE: ' + e.message
+        }
+      }
+
+      delBtn.addEventListener('click', Del)
+    </script>
+  </div>
+</body>
+
+</html>

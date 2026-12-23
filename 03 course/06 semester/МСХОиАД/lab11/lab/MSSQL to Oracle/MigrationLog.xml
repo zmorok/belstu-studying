@@ -1,0 +1,2622 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<log>
+<record>
+  <date>2026-04-28T08:58:57.418471500Z</date>
+  <nanos>471500</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Catalog Realtor_DB, Schema dbo coalesced to single schema Realtor_DB</message>
+  <key>Convert.COALESCED</key>
+  <catalog>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</catalog>
+  <param>Realtor_DB</param>
+  <param>dbo</param>
+  <param>Realtor_DB</param>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@3d66c04a</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:57.452950700Z</date>
+  <nanos>950700</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConvertUtils</class>
+  <message>Index 'UQ_Cities_name' on table 'Cities' has been dropped as it is a duplicate of a constraint</message>
+  <key>Convert.DROPPEDCONSTRAINTINDEX</key>
+  <catalog>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</catalog>
+  <param>UQ_Cities_name</param>
+  <param>Cities</param>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@6228d506</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:57.453478Z</date>
+  <nanos>478000</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConvertUtils</class>
+  <message>Index 'UQ_Types_name' on table 'Types' has been dropped as it is a duplicate of a constraint</message>
+  <key>Convert.DROPPEDCONSTRAINTINDEX</key>
+  <catalog>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</catalog>
+  <param>UQ_Types_name</param>
+  <param>Types</param>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@28593f3d</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:57.453994400Z</date>
+  <nanos>994400</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConvertUtils</class>
+  <message>Index 'UQ_Features_name' on table 'Features' has been dropped as it is a duplicate of a constraint</message>
+  <key>Convert.DROPPEDCONSTRAINTINDEX</key>
+  <catalog>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</catalog>
+  <param>UQ_Features_name</param>
+  <param>Features</param>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@1700bf0e</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:57.454656600Z</date>
+  <nanos>656600</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConvertUtils</class>
+  <message>Index 'UQ_Contracts_contract_number' on table 'Contracts' has been dropped as it is a duplicate of a constraint</message>
+  <key>Convert.DROPPEDCONSTRAINTINDEX</key>
+  <catalog>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</catalog>
+  <param>UQ_Contracts_contract_number</param>
+  <param>Contracts</param>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@4c72fb94</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:57.454656600Z</date>
+  <nanos>656600</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConvertUtils</class>
+  <message>Index 'UQ_Contracts_booking_id' on table 'Contracts' has been dropped as it is a duplicate of a constraint</message>
+  <key>Convert.DROPPEDCONSTRAINTINDEX</key>
+  <catalog>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</catalog>
+  <param>UQ_Contracts_booking_id</param>
+  <param>Contracts</param>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@917fd19</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:57.455753800Z</date>
+  <nanos>753800</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConvertUtils</class>
+  <message>Index 'IX_Contracts_booking_id' on table 'Contracts' has been dropped as it is a duplicate of a constraint</message>
+  <key>Convert.DROPPEDCONSTRAINTINDEX</key>
+  <catalog>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</catalog>
+  <param>IX_Contracts_booking_id</param>
+  <param>Contracts</param>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@1b7dcbfa</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:57.456275200Z</date>
+  <nanos>275200</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConvertUtils</class>
+  <message>Index 'UQ_Invoices_invoice_number' on table 'Invoices' has been dropped as it is a duplicate of a constraint</message>
+  <key>Convert.DROPPEDCONSTRAINTINDEX</key>
+  <catalog>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</catalog>
+  <param>UQ_Invoices_invoice_number</param>
+  <param>Invoices</param>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@40082d5a</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:57.456827100Z</date>
+  <nanos>827100</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConvertUtils</class>
+  <message>Index 'UQ_OwnerPayouts_booking_id' on table 'OwnerPayouts' has been dropped as it is a duplicate of a constraint</message>
+  <key>Convert.DROPPEDCONSTRAINTINDEX</key>
+  <catalog>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</catalog>
+  <param>UQ_OwnerPayouts_booking_id</param>
+  <param>OwnerPayouts</param>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@1cbd93fd</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:57.456827100Z</date>
+  <nanos>827100</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConvertUtils</class>
+  <message>Index 'IX_OwnerPayouts_booking_id' on table 'OwnerPayouts' has been dropped as it is a duplicate of a constraint</message>
+  <key>Convert.DROPPEDCONSTRAINTINDEX</key>
+  <catalog>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</catalog>
+  <param>IX_OwnerPayouts_booking_id</param>
+  <param>OwnerPayouts</param>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@2af45a46</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:57.457344900Z</date>
+  <nanos>344900</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConvertUtils</class>
+  <message>Index 'UQ_Reviews_booking_id' on table 'Reviews' has been dropped as it is a duplicate of a constraint</message>
+  <key>Convert.DROPPEDCONSTRAINTINDEX</key>
+  <catalog>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</catalog>
+  <param>UQ_Reviews_booking_id</param>
+  <param>Reviews</param>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@5fa376f9</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:57.457890600Z</date>
+  <nanos>890600</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConvertUtils</class>
+  <message>Index 'IX_Reviews_booking_id' on table 'Reviews' has been dropped as it is a duplicate of a constraint</message>
+  <key>Convert.DROPPEDCONSTRAINTINDEX</key>
+  <catalog>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</catalog>
+  <param>IX_Reviews_booking_id</param>
+  <param>Reviews</param>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@5ec0f2aa</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:57.458411400Z</date>
+  <nanos>411400</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConvertUtils</class>
+  <message>Index 'UQ_Users_email' on table 'Users' has been dropped as it is a duplicate of a constraint</message>
+  <key>Convert.DROPPEDCONSTRAINTINDEX</key>
+  <catalog>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</catalog>
+  <param>UQ_Users_email</param>
+  <param>Users</param>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@2e12b0f4</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:57.821144400Z</date>
+  <nanos>144400</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Column 'level' Changed to 'level_' (Invalid characters, reserved word or clash)</message>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@3d66c04a</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Default Values Transformed: The following column default values have been transformed during conversion</message>
+  <key>Convert.DEFAULT_LOG_HEADER</key>
+  <catalog>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</catalog>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@3d66c04a</param>
+
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Default value ('BYN') has been replaced with 'BYN'</message>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@273acb62</param>
+
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Bookings.currency</message>
+  <param>Bookings, MD_TABLES, 475301Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Invoices.currency</message>
+  <param>Invoices, MD_TABLES, 479001Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Payments.currency</message>
+  <param>Payments, MD_TABLES, 480551Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.OwnerPayouts.currency</message>
+  <param>OwnerPayouts, MD_TABLES, 481801Convert</param>
+
+</record>
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Default value ((0)) has been replaced with (0)</message>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@4890eaaf</param>
+
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Houses.deposit</message>
+  <param>Houses, MD_TABLES, 465151Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Houses.pets_allowed</message>
+  <param>Houses, MD_TABLES, 465151Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Houses.smoking_allowed</message>
+  <param>Houses, MD_TABLES, 465151Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Notifications.is_read</message>
+  <param>Notifications, MD_TABLES, 473501Convert</param>
+
+</record>
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Default value (sysutcdatetime()) has been replaced with sysutcdatetime()</message>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@6233bb47</param>
+
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.AuditLog.created_at</message>
+  <param>AuditLog, MD_TABLES, 458101Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Users.created_at</message>
+  <param>Users, MD_TABLES, 459901Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Houses.created_at</message>
+  <param>Houses, MD_TABLES, 465151Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.HousesPhotos.created_at</message>
+  <param>HousesPhotos, MD_TABLES, 470901Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.HouseFeatures.created_at</message>
+  <param>HouseFeatures, MD_TABLES, 471751Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Favorites.created_at</message>
+  <param>Favorites, MD_TABLES, 472901Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Notifications.created_at</message>
+  <param>Notifications, MD_TABLES, 473501Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Bookings.created_at</message>
+  <param>Bookings, MD_TABLES, 475301Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Contracts.created_at</message>
+  <param>Contracts, MD_TABLES, 477451Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Invoices.created_at</message>
+  <param>Invoices, MD_TABLES, 479001Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Payments.created_at</message>
+  <param>Payments, MD_TABLES, 480551Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.OwnerPayouts.planned_at</message>
+  <param>OwnerPayouts, MD_TABLES, 481801Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Reviews.created_at</message>
+  <param>Reviews, MD_TABLES, 483151Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.SupportTickets.created_at</message>
+  <param>SupportTickets, MD_TABLES, 484301Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.TicketMessages.created_at</message>
+  <param>TicketMessages, MD_TABLES, 487201Convert</param>
+
+</record>
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Default value ((1)) has been replaced with (1)</message>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@32a0d081</param>
+
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Users.status</message>
+  <param>Users, MD_TABLES, 459901Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Houses.status</message>
+  <param>Houses, MD_TABLES, 465151Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Houses.type_of_rental</message>
+  <param>Houses, MD_TABLES, 465151Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Bookings.guests_count</message>
+  <param>Bookings, MD_TABLES, 475301Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Bookings.status</message>
+  <param>Bookings, MD_TABLES, 475301Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Invoices.status</message>
+  <param>Invoices, MD_TABLES, 479001Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Payments.status</message>
+  <param>Payments, MD_TABLES, 480551Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.OwnerPayouts.status</message>
+  <param>OwnerPayouts, MD_TABLES, 481801Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.SupportTickets.status</message>
+  <param>SupportTickets, MD_TABLES, 484301Convert</param>
+
+</record>
+</record>
+</record>
+<record>
+  <date>2026-04-28T08:58:59.704576700Z</date>
+  <nanos>576700</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:CK_Houses_price_deposit_non_negative</message>
+  <param>CK_Houses_price_deposit_non_negative, MD_CONSTRAINTS, 434901Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:00.210002500Z</date>
+  <nanos>2500</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted CK_Houses_price_deposit_non_negative in 0 seconds</message>
+  <param>CK_Houses_price_deposit_non_negative, MD_CONSTRAINTS, 505551Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:00.285651300Z</date>
+  <nanos>651300</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:CK_Bookings_booking_dates</message>
+  <param>CK_Bookings_booking_dates, MD_CONSTRAINTS, 434951Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:00.513553400Z</date>
+  <nanos>553400</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted CK_Bookings_booking_dates in 0 seconds</message>
+  <param>CK_Bookings_booking_dates, MD_CONSTRAINTS, 505651Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:00.585380300Z</date>
+  <nanos>380300</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:CK_Users_status</message>
+  <param>CK_Users_status, MD_CONSTRAINTS, 435001Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:00.822021Z</date>
+  <nanos>21000</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted CK_Users_status in 0 seconds</message>
+  <param>CK_Users_status, MD_CONSTRAINTS, 505751Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:00.898561500Z</date>
+  <nanos>561500</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:CK_Houses_type_of_rental</message>
+  <param>CK_Houses_type_of_rental, MD_CONSTRAINTS, 435101Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:01.113090300Z</date>
+  <nanos>90300</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted CK_Houses_type_of_rental in 0 seconds</message>
+  <param>CK_Houses_type_of_rental, MD_CONSTRAINTS, 505951Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:01.177102100Z</date>
+  <nanos>102100</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:CK_Houses_status</message>
+  <param>CK_Houses_status, MD_CONSTRAINTS, 435201Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:01.366795200Z</date>
+  <nanos>795200</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted CK_Houses_status in 0 seconds</message>
+  <param>CK_Houses_status, MD_CONSTRAINTS, 506151Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:01.421045700Z</date>
+  <nanos>45700</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:CK_Bookings_booking_status</message>
+  <param>CK_Bookings_booking_status, MD_CONSTRAINTS, 435301Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:01.661051Z</date>
+  <nanos>51000</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted CK_Bookings_booking_status in 0 seconds</message>
+  <param>CK_Bookings_booking_status, MD_CONSTRAINTS, 506351Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:01.729845200Z</date>
+  <nanos>845200</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:CK_Invoices_invoice_status</message>
+  <param>CK_Invoices_invoice_status, MD_CONSTRAINTS, 435401Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:01.983006100Z</date>
+  <nanos>6100</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted CK_Invoices_invoice_status in 0 seconds</message>
+  <param>CK_Invoices_invoice_status, MD_CONSTRAINTS, 506551Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:02.043499700Z</date>
+  <nanos>499700</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:CK_Invoices_currency</message>
+  <param>CK_Invoices_currency, MD_CONSTRAINTS, 435501Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:02.241942900Z</date>
+  <nanos>942900</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted CK_Invoices_currency in 0 seconds</message>
+  <param>CK_Invoices_currency, MD_CONSTRAINTS, 506751Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:02.303845300Z</date>
+  <nanos>845300</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:Ck_Invoices_amount</message>
+  <param>Ck_Invoices_amount, MD_CONSTRAINTS, 435601Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:02.496585Z</date>
+  <nanos>585000</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted Ck_Invoices_amount in 0 seconds</message>
+  <param>Ck_Invoices_amount, MD_CONSTRAINTS, 506951Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:02.554147700Z</date>
+  <nanos>147700</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:CK_Payments_status</message>
+  <param>CK_Payments_status, MD_CONSTRAINTS, 435701Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:02.739891100Z</date>
+  <nanos>891100</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted CK_Payments_status in 0 seconds</message>
+  <param>CK_Payments_status, MD_CONSTRAINTS, 507151Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:02.797175600Z</date>
+  <nanos>175600</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:CK__Payments__paymen__4E0988E7</message>
+  <param>CK__Payments__paymen__4E0988E7, MD_CONSTRAINTS, 435801Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:03.001631800Z</date>
+  <nanos>631800</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted CK__Payments__paymen__4E0988E7 in 0 seconds</message>
+  <param>CK__Payments__paymen__4E0988E7, MD_CONSTRAINTS, 507351Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:03.064515200Z</date>
+  <nanos>515200</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:CK_Payments_currency</message>
+  <param>CK_Payments_currency, MD_CONSTRAINTS, 435901Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:03.223350600Z</date>
+  <nanos>350600</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted CK_Payments_currency in 0 seconds</message>
+  <param>CK_Payments_currency, MD_CONSTRAINTS, 507551Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:03.279500900Z</date>
+  <nanos>500900</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:CK_Payments_amount</message>
+  <param>CK_Payments_amount, MD_CONSTRAINTS, 436001Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:03.429002800Z</date>
+  <nanos>2800</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted CK_Payments_amount in 0 seconds</message>
+  <param>CK_Payments_amount, MD_CONSTRAINTS, 507751Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:03.486996900Z</date>
+  <nanos>996900</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:CK_OwnerPayouts_status</message>
+  <param>CK_OwnerPayouts_status, MD_CONSTRAINTS, 436101Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:03.664269700Z</date>
+  <nanos>269700</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted CK_OwnerPayouts_status in 0 seconds</message>
+  <param>CK_OwnerPayouts_status, MD_CONSTRAINTS, 507951Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:03.719629800Z</date>
+  <nanos>629800</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:CK_OwnerPayouts_currency</message>
+  <param>CK_OwnerPayouts_currency, MD_CONSTRAINTS, 436201Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:03.868313700Z</date>
+  <nanos>313700</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted CK_OwnerPayouts_currency in 0 seconds</message>
+  <param>CK_OwnerPayouts_currency, MD_CONSTRAINTS, 508151Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:03.922368800Z</date>
+  <nanos>368800</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:CK_OwnerPayouts_amount</message>
+  <param>CK_OwnerPayouts_amount, MD_CONSTRAINTS, 436301Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:04.046126900Z</date>
+  <nanos>126900</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted CK_OwnerPayouts_amount in 0 seconds</message>
+  <param>CK_OwnerPayouts_amount, MD_CONSTRAINTS, 508351Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:04.114533400Z</date>
+  <nanos>533400</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:CK__Reviews__rating__60283922</message>
+  <param>CK__Reviews__rating__60283922, MD_CONSTRAINTS, 436401Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:04.278821100Z</date>
+  <nanos>821100</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted CK__Reviews__rating__60283922 in 0 seconds</message>
+  <param>CK__Reviews__rating__60283922, MD_CONSTRAINTS, 508551Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:04.336005Z</date>
+  <nanos>5000</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:CK_SupportTickets_status</message>
+  <param>CK_SupportTickets_status, MD_CONSTRAINTS, 436501Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:04.492448300Z</date>
+  <nanos>448300</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted CK_SupportTickets_status in 0 seconds</message>
+  <param>CK_SupportTickets_status, MD_CONSTRAINTS, 508751Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:04.666046600Z</date>
+  <nanos>46600</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:vw_UserUnreadNotifications</message>
+  <param>vw_UserUnreadNotifications, MD_VIEWS, 355151Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:04.890172200Z</date>
+  <nanos>172200</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted vw_UserUnreadNotifications in 0 seconds</message>
+  <param>vw_UserUnreadNotifications, MD_VIEWS, 489701Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:04.945119200Z</date>
+  <nanos>119200</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:vw_HousesPublic</message>
+  <param>vw_HousesPublic, MD_VIEWS, 355251Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:05.425178400Z</date>
+  <nanos>178400</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted vw_HousesPublic in 0 seconds</message>
+  <param>vw_HousesPublic, MD_VIEWS, 489801Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:05.477615200Z</date>
+  <nanos>615200</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:vw_HouseFeatures</message>
+  <param>vw_HouseFeatures, MD_VIEWS, 355351Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:05.549319200Z</date>
+  <nanos>319200</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>SEVERE</level>
+  <class>oracle.dbtools.migration.workbench.core.logging.MigrationLogUtil</class>
+  <message>Failed To Convert View vw_HouseFeatures antlr.NoViableAltException&gt;Realtor_DB.dbo.vw_HouseFeatures:unexpected end of subtree:Line 0 Column 0:
+[Realtor_DB.dbo.vw_HouseFeatures [ line 6:38: unexpected token: GROUP ]]</message>
+  <param>vw_HouseFeatures, MD_VIEWS, 489901Convert</param>
+  <exception>
+    <message>oracle.dbtools.migration.translation.api.exceptions.TranslationException: antlr.NoViableAltException&gt;Realtor_DB.dbo.vw_HouseFeatures:unexpected end of subtree:Line 0 Column 0:
+[Realtor_DB.dbo.vw_HouseFeatures [ line 6:38: unexpected token: GROUP ]]</message>
+    <frame>
+      <class>oracle.dbtools.migration.parser.grammar.TSQLTreeParser</class>
+      <line>206</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.migration.parser.plugin.AbstractParserMain</class>
+      <line>1238</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.migration.parser.plugin.AbstractParserMain</class>
+      <line>1113</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.migration.parser.plugin.AbstractParserMain</class>
+      <line>1052</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.migration.parser.plugin.AbstractParserMain</class>
+      <line>172</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.migration.parser.plugin.AbstractParserMain</class>
+      <line>567</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+      <line>3117</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+      <line>3001</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+      <line>516</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.migration.workbench.core.ui.FullMigrateTask</class>
+      <line>1156</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.migration.workbench.core.ui.FullMigrateTask</class>
+      <line>425</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.migration.workbench.core.ui.FullMigrateTask</class>
+      <line>321</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.migration.workbench.core.ui.FullMigrateTask</class>
+      <line>154</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.raptor.backgroundTask.RaptorTask</class>
+      <line>204</line>
+    </frame>
+    <frame>
+      <class>java.util.concurrent.FutureTask</class>
+      <line>317</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.raptor.backgroundTask.RaptorTaskManager$RaptorFutureTask</class>
+      <line>798</line>
+    </frame>
+    <frame>
+      <class>java.util.concurrent.Executors$RunnableAdapter</class>
+      <line>572</line>
+    </frame>
+    <frame>
+      <class>java.util.concurrent.FutureTask</class>
+      <line>317</line>
+    </frame>
+    <frame>
+      <class>java.util.concurrent.ThreadPoolExecutor</class>
+      <line>1144</line>
+    </frame>
+    <frame>
+      <class>java.util.concurrent.ThreadPoolExecutor$Worker</class>
+      <line>642</line>
+    </frame>
+    <frame>
+      <class>java.lang.Thread</class>
+      <line>1575</line>
+    </frame>
+  </exception>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:05.598499200Z</date>
+  <nanos>499200</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:vw_BookingSummary</message>
+  <param>vw_BookingSummary, MD_VIEWS, 355451Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:06.136302700Z</date>
+  <nanos>302700</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted vw_BookingSummary in 0 seconds</message>
+  <param>vw_BookingSummary, MD_VIEWS, 490001Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:06.234817300Z</date>
+  <nanos>817300</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:fn_diagramobjects</message>
+  <param>fn_diagramobjects, MD_STORED_PROGRAMS, 490301Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:06.360788200Z</date>
+  <nanos>788200</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Multiple Limitations for Stored Procedure fn_diagramobjects</message>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@4c474084</param>
+
+<record>
+  <date>2026-04-28T08:59:06.360788200Z</date>
+  <nanos>788200</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Translation limitation 'OBJECT_ID' encountered on Stored Procedure Realtor_DB.dbo.fn_diagramobjects line 18 column 32</message>
+  <param>fn_diagramobjects, MD_STORED_PROGRAMS, 490301</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:06.360788200Z</date>
+  <nanos>788200</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Translation limitation 'OBJECT_ID' encountered on Stored Procedure Realtor_DB.dbo.fn_diagramobjects line 19 column 22</message>
+  <param>fn_diagramobjects, MD_STORED_PROGRAMS, 490301</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:06.360788200Z</date>
+  <nanos>788200</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Translation limitation 'OBJECT_ID' encountered on Stored Procedure Realtor_DB.dbo.fn_diagramobjects line 20 column 23</message>
+  <param>fn_diagramobjects, MD_STORED_PROGRAMS, 490301</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:06.360788200Z</date>
+  <nanos>788200</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Translation limitation 'OBJECT_ID' encountered on Stored Procedure Realtor_DB.dbo.fn_diagramobjects line 21 column 32</message>
+  <param>fn_diagramobjects, MD_STORED_PROGRAMS, 490301</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:06.360788200Z</date>
+  <nanos>788200</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Translation limitation 'OBJECT_ID' encountered on Stored Procedure Realtor_DB.dbo.fn_diagramobjects line 22 column 24</message>
+  <param>fn_diagramobjects, MD_STORED_PROGRAMS, 490301</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:06.360788200Z</date>
+  <nanos>788200</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Translation limitation 'OBJECT_ID' encountered on Stored Procedure Realtor_DB.dbo.fn_diagramobjects line 23 column 24</message>
+  <param>fn_diagramobjects, MD_STORED_PROGRAMS, 490301</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:06.360788200Z</date>
+  <nanos>788200</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Translation limitation 'OBJECT_ID' encountered on Stored Procedure Realtor_DB.dbo.fn_diagramobjects line 24 column 23</message>
+  <param>fn_diagramobjects, MD_STORED_PROGRAMS, 490301</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:06.360788200Z</date>
+  <nanos>788200</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Translation limitation 'OBJECT_ID' encountered on Stored Procedure Realtor_DB.dbo.fn_diagramobjects line 25 column 22</message>
+  <param>fn_diagramobjects, MD_STORED_PROGRAMS, 490301</param>
+
+</record>
+</record>
+<record>
+  <date>2026-04-28T08:59:06.365968300Z</date>
+  <nanos>968300</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted fn_diagramobjects in 0 seconds</message>
+  <param>fn_diagramobjects, MD_STORED_PROGRAMS, 490301Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:06.479534Z</date>
+  <nanos>534000</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:AddSubFeature</message>
+  <param>AddSubFeature, MD_STORED_PROGRAMS, 490101Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:06.796508600Z</date>
+  <nanos>508600</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted AddSubFeature in 0 seconds</message>
+  <param>AddSubFeature, MD_STORED_PROGRAMS, 490101Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:06.875748900Z</date>
+  <nanos>748900</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:Features_AddNode</message>
+  <param>Features_AddNode, MD_STORED_PROGRAMS, 490201Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:06.956247Z</date>
+  <nanos>247000</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Translation limitation '(' encountered on Stored Procedure Realtor_DB.dbo.Features_AddNode line 17 column 48</message>
+  <param>Features_AddNode, MD_STORED_PROGRAMS, 490201</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:06.956810400Z</date>
+  <nanos>810400</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted Features_AddNode in 0 seconds</message>
+  <param>Features_AddNode, MD_STORED_PROGRAMS, 490201Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:07.035101Z</date>
+  <nanos>101000</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:GetSubFeatures</message>
+  <param>GetSubFeatures, MD_STORED_PROGRAMS, 490451Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:07.260644500Z</date>
+  <nanos>644500</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted GetSubFeatures in 0 seconds</message>
+  <param>GetSubFeatures, MD_STORED_PROGRAMS, 490451Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:07.320891500Z</date>
+  <nanos>891500</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:MoveFeatureBranch</message>
+  <param>MoveFeatureBranch, MD_STORED_PROGRAMS, 490551Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:07.369271Z</date>
+  <nanos>271000</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>SEVERE</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Failed To Convert Stored Procedure MoveFeatureBranch antlr.NoViableAltException&gt;Realtor_DB.dbo.MoveFeatureBranch:unexpected end of subtree:Line 0 Column 0:
+[Realtor_DB.dbo.MoveFeatureBranch [ line 21:42: expecting "end", found ')' ]]</message>
+  <param>MoveFeatureBranch, MD_STORED_PROGRAMS, 490551Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:07.418656400Z</date>
+  <nanos>656400</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:sp_alterdiagram</message>
+  <param>sp_alterdiagram, MD_STORED_PROGRAMS, 490651Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:07.590641300Z</date>
+  <nanos>641300</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Multiple Limitations for Stored Procedure sp_alterdiagram</message>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@4daac7d0</param>
+
+<record>
+  <date>2026-04-28T08:59:07.590641300Z</date>
+  <nanos>641300</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Translation limitation 'EXECUTE_AS' encountered on Stored Procedure Realtor_DB.dbo.sp_alterdiagram line 27 column 3</message>
+  <param>sp_alterdiagram, MD_STORED_PROGRAMS, 490651</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:07.590641300Z</date>
+  <nanos>641300</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Translation limitation 'IS_MEMBER' encountered on Stored Procedure Realtor_DB.dbo.sp_alterdiagram line 29 column 19</message>
+  <param>sp_alterdiagram, MD_STORED_PROGRAMS, 490651</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:07.590641300Z</date>
+  <nanos>641300</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Translation limitation 'REVERT' encountered on Stored Procedure Realtor_DB.dbo.sp_alterdiagram line 32 column 3</message>
+  <param>sp_alterdiagram, MD_STORED_PROGRAMS, 490651</param>
+
+</record>
+</record>
+<record>
+  <date>2026-04-28T08:59:07.592314300Z</date>
+  <nanos>314300</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted sp_alterdiagram in 0 seconds</message>
+  <param>sp_alterdiagram, MD_STORED_PROGRAMS, 490651Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:07.673124900Z</date>
+  <nanos>124900</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:sp_creatediagram</message>
+  <param>sp_creatediagram, MD_STORED_PROGRAMS, 490751Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:07.824749500Z</date>
+  <nanos>749500</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Multiple Limitations for Stored Procedure sp_creatediagram</message>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@4f819ad5</param>
+
+<record>
+  <date>2026-04-28T08:59:07.824749500Z</date>
+  <nanos>749500</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Translation limitation 'EXECUTE_AS' encountered on Stored Procedure Realtor_DB.dbo.sp_creatediagram line 23 column 3</message>
+  <param>sp_creatediagram, MD_STORED_PROGRAMS, 490751</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:07.824749500Z</date>
+  <nanos>749500</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Translation limitation 'IS_MEMBER' encountered on Stored Procedure Realtor_DB.dbo.sp_creatediagram line 25 column 19</message>
+  <param>sp_creatediagram, MD_STORED_PROGRAMS, 490751</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:07.824749500Z</date>
+  <nanos>749500</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Translation limitation 'REVERT' encountered on Stored Procedure Realtor_DB.dbo.sp_creatediagram line 26 column 3</message>
+  <param>sp_creatediagram, MD_STORED_PROGRAMS, 490751</param>
+
+</record>
+</record>
+<record>
+  <date>2026-04-28T08:59:07.825758300Z</date>
+  <nanos>758300</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted sp_creatediagram in 0 seconds</message>
+  <param>sp_creatediagram, MD_STORED_PROGRAMS, 490751Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:07.900599Z</date>
+  <nanos>599000</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:sp_dropdiagram</message>
+  <param>sp_dropdiagram, MD_STORED_PROGRAMS, 490851Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:08.021158400Z</date>
+  <nanos>158400</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Multiple Limitations for Stored Procedure sp_dropdiagram</message>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@70a9e921</param>
+
+<record>
+  <date>2026-04-28T08:59:08.021158400Z</date>
+  <nanos>158400</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Translation limitation 'EXECUTE_AS' encountered on Stored Procedure Realtor_DB.dbo.sp_dropdiagram line 22 column 3</message>
+  <param>sp_dropdiagram, MD_STORED_PROGRAMS, 490851</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:08.021158400Z</date>
+  <nanos>158400</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Translation limitation 'IS_MEMBER' encountered on Stored Procedure Realtor_DB.dbo.sp_dropdiagram line 24 column 19</message>
+  <param>sp_dropdiagram, MD_STORED_PROGRAMS, 490851</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:08.021158400Z</date>
+  <nanos>158400</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Translation limitation 'REVERT' encountered on Stored Procedure Realtor_DB.dbo.sp_dropdiagram line 27 column 3</message>
+  <param>sp_dropdiagram, MD_STORED_PROGRAMS, 490851</param>
+
+</record>
+</record>
+<record>
+  <date>2026-04-28T08:59:08.022240100Z</date>
+  <nanos>240100</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted sp_dropdiagram in 0 seconds</message>
+  <param>sp_dropdiagram, MD_STORED_PROGRAMS, 490851Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:08.090845200Z</date>
+  <nanos>845200</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:sp_helpdiagramdefinition</message>
+  <param>sp_helpdiagramdefinition, MD_STORED_PROGRAMS, 490951Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:08.216805300Z</date>
+  <nanos>805300</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Multiple Limitations for Stored Procedure sp_helpdiagramdefinition</message>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@479131c8</param>
+
+<record>
+  <date>2026-04-28T08:59:08.216805300Z</date>
+  <nanos>805300</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Translation limitation 'EXECUTE_AS' encountered on Stored Procedure Realtor_DB.dbo.sp_helpdiagramdefinition line 22 column 3</message>
+  <param>sp_helpdiagramdefinition, MD_STORED_PROGRAMS, 490951</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:08.216805300Z</date>
+  <nanos>805300</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Translation limitation 'IS_MEMBER' encountered on Stored Procedure Realtor_DB.dbo.sp_helpdiagramdefinition line 24 column 19</message>
+  <param>sp_helpdiagramdefinition, MD_STORED_PROGRAMS, 490951</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:08.216805300Z</date>
+  <nanos>805300</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Translation limitation 'REVERT' encountered on Stored Procedure Realtor_DB.dbo.sp_helpdiagramdefinition line 27 column 3</message>
+  <param>sp_helpdiagramdefinition, MD_STORED_PROGRAMS, 490951</param>
+
+</record>
+</record>
+<record>
+  <date>2026-04-28T08:59:08.217975200Z</date>
+  <nanos>975200</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted sp_helpdiagramdefinition in 0 seconds</message>
+  <param>sp_helpdiagramdefinition, MD_STORED_PROGRAMS, 490951Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:08.286190500Z</date>
+  <nanos>190500</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:sp_helpdiagrams</message>
+  <param>sp_helpdiagrams, MD_STORED_PROGRAMS, 491051Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:08.406232500Z</date>
+  <nanos>232500</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Multiple Limitations for Stored Procedure sp_helpdiagrams</message>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@2011bf7c</param>
+
+<record>
+  <date>2026-04-28T08:59:08.406232500Z</date>
+  <nanos>232500</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Translation limitation 'EXECUTE_AS' encountered on Stored Procedure Realtor_DB.dbo.sp_helpdiagrams line 11 column 3</message>
+  <param>sp_helpdiagrams, MD_STORED_PROGRAMS, 491051</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:08.406232500Z</date>
+  <nanos>232500</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Translation limitation 'IS_MEMBER' encountered on Stored Procedure Realtor_DB.dbo.sp_helpdiagrams line 13 column 32</message>
+  <param>sp_helpdiagrams, MD_STORED_PROGRAMS, 491051</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:08.406232500Z</date>
+  <nanos>232500</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Translation limitation 'REVERT' encountered on Stored Procedure Realtor_DB.dbo.sp_helpdiagrams line 14 column 3</message>
+  <param>sp_helpdiagrams, MD_STORED_PROGRAMS, 491051</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:08.406232500Z</date>
+  <nanos>232500</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Translation limitation 'DB_NAME' encountered on Stored Procedure Realtor_DB.dbo.sp_helpdiagrams line 16 column 17</message>
+  <param>sp_helpdiagrams, MD_STORED_PROGRAMS, 491051</param>
+
+</record>
+</record>
+<record>
+  <date>2026-04-28T08:59:08.407393400Z</date>
+  <nanos>393400</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted sp_helpdiagrams in 0 seconds</message>
+  <param>sp_helpdiagrams, MD_STORED_PROGRAMS, 491051Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:08.483562300Z</date>
+  <nanos>562300</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:sp_renamediagram</message>
+  <param>sp_renamediagram, MD_STORED_PROGRAMS, 491151Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:08.690386400Z</date>
+  <nanos>386400</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Multiple Limitations for Stored Procedure sp_renamediagram</message>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@30bf0e01</param>
+
+<record>
+  <date>2026-04-28T08:59:08.690386400Z</date>
+  <nanos>386400</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Translation limitation 'EXECUTE_AS' encountered on Stored Procedure Realtor_DB.dbo.sp_renamediagram line 25 column 3</message>
+  <param>sp_renamediagram, MD_STORED_PROGRAMS, 491151</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:08.690386400Z</date>
+  <nanos>386400</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Translation limitation 'IS_MEMBER' encountered on Stored Procedure Realtor_DB.dbo.sp_renamediagram line 27 column 19</message>
+  <param>sp_renamediagram, MD_STORED_PROGRAMS, 491151</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:08.690386400Z</date>
+  <nanos>386400</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Translation limitation 'REVERT' encountered on Stored Procedure Realtor_DB.dbo.sp_renamediagram line 30 column 3</message>
+  <param>sp_renamediagram, MD_STORED_PROGRAMS, 491151</param>
+
+</record>
+</record>
+<record>
+  <date>2026-04-28T08:59:08.691513400Z</date>
+  <nanos>513400</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted sp_renamediagram in 0 seconds</message>
+  <param>sp_renamediagram, MD_STORED_PROGRAMS, 491151Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:08.763844600Z</date>
+  <nanos>844600</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:sp_upgraddiagrams</message>
+  <param>sp_upgraddiagrams, MD_STORED_PROGRAMS, 491251Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:09.077096100Z</date>
+  <nanos>96100</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Multiple Limitations for Stored Procedure sp_upgraddiagrams</message>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@4efdeda4</param>
+
+<record>
+  <date>2026-04-28T08:59:09.077096100Z</date>
+  <nanos>96100</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Translation limitation 'OBJECT_ID' encountered on Stored Procedure Realtor_DB.dbo.sp_upgraddiagrams line 4 column 6</message>
+  <param>sp_upgraddiagrams, MD_STORED_PROGRAMS, 491251</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:09.077096100Z</date>
+  <nanos>96100</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.core.util.MultiLevelLogManager</class>
+  <message>Translation limitation 'OBJECT_ID' encountered on Stored Procedure Realtor_DB.dbo.sp_upgraddiagrams line 36 column 6</message>
+  <param>sp_upgraddiagrams, MD_STORED_PROGRAMS, 491251</param>
+
+</record>
+</record>
+<record>
+  <date>2026-04-28T08:59:09.078188600Z</date>
+  <nanos>188600</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Successfully Converted sp_upgraddiagrams in 0 seconds</message>
+  <param>sp_upgraddiagrams, MD_STORED_PROGRAMS, 491251Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:09.172493300Z</date>
+  <nanos>493300</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:tr_Users_Audit</message>
+  <param>tr_Users_Audit, MD_TRIGGERS, 355551Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:09.246360700Z</date>
+  <nanos>360700</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>SEVERE</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Failed To Convert Trigger tr_Users_Audit antlr.NoViableAltException&gt;Realtor_DB.dbo.tr_Users_Audit:unexpected end of subtree:Line 0 Column 0:
+[Realtor_DB.dbo.tr_Users_Audit [ line 16:5: unexpected token: INSERT ],Realtor_DB.dbo.tr_Users_Audit [ line 16:5: unexpected token: INSERT ],Realtor_DB.dbo.tr_Users_Audit [ line 17:5: unexpected token: SELECT ],Realtor_DB.dbo.tr_Users_Audit [ line 17:5: unexpected token: SELECT ],Realtor_DB.dbo.tr_Users_Audit [ line 20:20: unexpected token: USER_ID ]]</message>
+  <param>tr_Users_Audit, MD_TRIGGERS, 355551Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:09.298544900Z</date>
+  <nanos>544900</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:tr_Houses_Audit</message>
+  <param>tr_Houses_Audit, MD_TRIGGERS, 355651Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:09.371758600Z</date>
+  <nanos>758600</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>SEVERE</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Failed To Convert Trigger tr_Houses_Audit antlr.NoViableAltException&gt;Realtor_DB.dbo.tr_Houses_Audit:unexpected end of subtree:Line 0 Column 0:
+[Realtor_DB.dbo.tr_Houses_Audit [ line 12:5: unexpected token: INSERT ],Realtor_DB.dbo.tr_Houses_Audit [ line 12:5: unexpected token: INSERT ],Realtor_DB.dbo.tr_Houses_Audit [ line 13:5: unexpected token: SELECT ],Realtor_DB.dbo.tr_Houses_Audit [ line 13:5: unexpected token: SELECT ],Realtor_DB.dbo.tr_Houses_Audit [ line 16:56: unexpected token: IS ],Realtor_DB.dbo.tr_Houses_Audit [ line 17:56: unexpected token: IS ],Realtor_DB.dbo.tr_Houses_Audit [ line 18:52: unexpected token: IS ],Realtor_DB.dbo.tr_Houses_Audit [ line 19:13: unexpected token: AS ]]</message>
+  <param>tr_Houses_Audit, MD_TRIGGERS, 355651Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:09.432355500Z</date>
+  <nanos>355500</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Attempting Convert:tr_Bookings_Audit</message>
+  <param>tr_Bookings_Audit, MD_TRIGGERS, 355751Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:09.502084400Z</date>
+  <nanos>84400</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>SEVERE</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Failed To Convert Trigger tr_Bookings_Audit antlr.NoViableAltException&gt;Realtor_DB.dbo.tr_Bookings_Audit:unexpected end of subtree:Line 0 Column 0:
+[Realtor_DB.dbo.tr_Bookings_Audit [ line 12:5: unexpected token: INSERT ],Realtor_DB.dbo.tr_Bookings_Audit [ line 12:5: unexpected token: INSERT ],Realtor_DB.dbo.tr_Bookings_Audit [ line 13:5: unexpected token: SELECT ],Realtor_DB.dbo.tr_Bookings_Audit [ line 13:5: unexpected token: SELECT ],Realtor_DB.dbo.tr_Bookings_Audit [ line 16:60: unexpected token: IS ],Realtor_DB.dbo.tr_Bookings_Audit [ line 17:60: unexpected token: IS ],Realtor_DB.dbo.tr_Bookings_Audit [ line 18:56: unexpected token: IS ],Realtor_DB.dbo.tr_Bookings_Audit [ line 19:13: unexpected token: AS ]]</message>
+  <param>tr_Bookings_Audit, MD_TRIGGERS, 355751Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:09.605947Z</date>
+  <nanos>947000</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.workbench.core.ui.FullMigrateTask</class>
+  <message>Convert completed in 10 seconds</message>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@3d66c04a</param>
+
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Default value ('BYN') has been replaced with 'BYN'</message>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@273acb62</param>
+
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Bookings.currency</message>
+  <param>Bookings, MD_TABLES, 475301Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Invoices.currency</message>
+  <param>Invoices, MD_TABLES, 479001Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Payments.currency</message>
+  <param>Payments, MD_TABLES, 480551Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.OwnerPayouts.currency</message>
+  <param>OwnerPayouts, MD_TABLES, 481801Convert</param>
+
+</record>
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Default value ((0)) has been replaced with (0)</message>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@4890eaaf</param>
+
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Houses.deposit</message>
+  <param>Houses, MD_TABLES, 465151Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Houses.pets_allowed</message>
+  <param>Houses, MD_TABLES, 465151Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Houses.smoking_allowed</message>
+  <param>Houses, MD_TABLES, 465151Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Notifications.is_read</message>
+  <param>Notifications, MD_TABLES, 473501Convert</param>
+
+</record>
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Default value (sysutcdatetime()) has been replaced with sysutcdatetime()</message>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@6233bb47</param>
+
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.AuditLog.created_at</message>
+  <param>AuditLog, MD_TABLES, 458101Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Users.created_at</message>
+  <param>Users, MD_TABLES, 459901Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Houses.created_at</message>
+  <param>Houses, MD_TABLES, 465151Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.HousesPhotos.created_at</message>
+  <param>HousesPhotos, MD_TABLES, 470901Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.HouseFeatures.created_at</message>
+  <param>HouseFeatures, MD_TABLES, 471751Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Favorites.created_at</message>
+  <param>Favorites, MD_TABLES, 472901Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Notifications.created_at</message>
+  <param>Notifications, MD_TABLES, 473501Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Bookings.created_at</message>
+  <param>Bookings, MD_TABLES, 475301Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Contracts.created_at</message>
+  <param>Contracts, MD_TABLES, 477451Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Invoices.created_at</message>
+  <param>Invoices, MD_TABLES, 479001Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Payments.created_at</message>
+  <param>Payments, MD_TABLES, 480551Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.OwnerPayouts.planned_at</message>
+  <param>OwnerPayouts, MD_TABLES, 481801Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Reviews.created_at</message>
+  <param>Reviews, MD_TABLES, 483151Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.SupportTickets.created_at</message>
+  <param>SupportTickets, MD_TABLES, 484301Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.TicketMessages.created_at</message>
+  <param>TicketMessages, MD_TABLES, 487201Convert</param>
+
+</record>
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Default value ((1)) has been replaced with (1)</message>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@32a0d081</param>
+
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Users.status</message>
+  <param>Users, MD_TABLES, 459901Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Houses.status</message>
+  <param>Houses, MD_TABLES, 465151Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Houses.type_of_rental</message>
+  <param>Houses, MD_TABLES, 465151Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Bookings.guests_count</message>
+  <param>Bookings, MD_TABLES, 475301Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Bookings.status</message>
+  <param>Bookings, MD_TABLES, 475301Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Invoices.status</message>
+  <param>Invoices, MD_TABLES, 479001Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.Payments.status</message>
+  <param>Payments, MD_TABLES, 480551Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.OwnerPayouts.status</message>
+  <param>OwnerPayouts, MD_TABLES, 481801Convert</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:58:58.492924Z</date>
+  <nanos>924000</nanos>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.convert.ConverterWorker</class>
+  <message>Realtor_DB.SupportTickets.status</message>
+  <param>SupportTickets, MD_TABLES, 484301Convert</param>
+
+</record>
+</record>
+</record>
+<record>
+  <date>2026-04-28T08:59:12.124765300Z</date>
+  <nanos>765300</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.generate.GenerateWorker</class>
+  <message>Trigger 'tr_Users_Audit' has a language id of 'FailedSQL' so will not output for generation</message>
+  <key>Generate.TRIGGERNOTCONVERTED</key>
+  <catalog>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</catalog>
+  <param>tr_Users_Audit</param>
+  <param>FailedSQL</param>
+  <param>tr_Users_Audit, MD_TRIGGERS, 461451Generate</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:12.129632600Z</date>
+  <nanos>632600</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.generate.GenerateWorker</class>
+  <message>Trigger 'tr_Houses_Audit' has a language id of 'FailedSQL' so will not output for generation</message>
+  <key>Generate.TRIGGERNOTCONVERTED</key>
+  <catalog>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</catalog>
+  <param>tr_Houses_Audit</param>
+  <param>FailedSQL</param>
+  <param>tr_Houses_Audit, MD_TRIGGERS, 469701Generate</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:12.134014700Z</date>
+  <nanos>14700</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.generate.GenerateWorker</class>
+  <message>Trigger 'tr_Bookings_Audit' has a language id of 'FailedSQL' so will not output for generation</message>
+  <key>Generate.TRIGGERNOTCONVERTED</key>
+  <catalog>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</catalog>
+  <param>tr_Bookings_Audit</param>
+  <param>FailedSQL</param>
+  <param>tr_Bookings_Audit, MD_TRIGGERS, 477351Generate</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:12.144505300Z</date>
+  <nanos>505300</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.generate.GenerateWorker</class>
+  <message>View 'vw_HouseFeatures' has a language id of 'FailedSQL'  so will not output for generation</message>
+  <key>Generate.VIEWNOTCONVERTED</key>
+  <catalog>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</catalog>
+  <param>vw_HouseFeatures</param>
+  <param>FailedSQL</param>
+  <param>vw_HouseFeatures, MD_VIEWS, 489901Generate</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:12.166452700Z</date>
+  <nanos>452700</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>WARNING</level>
+  <class>oracle.dbtools.migration.generate.GenerateWorker</class>
+  <message>Stored Procedure 'MoveFeatureBranch' has language id of 'FailedSQL' so will not output for generation</message>
+  <key>Generate.PROCNOTCONVERTED</key>
+  <catalog>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</catalog>
+  <param>MoveFeatureBranch</param>
+  <param>FailedSQL</param>
+  <param>MoveFeatureBranch, MD_STORED_PROGRAMS, 490551Generate</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:18.046237100Z</date>
+  <nanos>237100</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>SEVERE</level>
+  <class>oracle.dbtools.migration.workbench.core.logging.MigrationLogUtil</class>
+  <message>Failed to disable constraints: Data Move</message>
+  <key>DataMove.DISABLE_CONSTRAINTS_FAILED</key>
+  <catalog>&lt;null&gt;</catalog>
+  <param>Data Move</param>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@10a8d16d</param>
+  <exception>
+    <message>java.sql.SQLSyntaxErrorException: ORA-00942: таблица или представление  "REALTOR_DB"."FEATURES" не существует
+
+https://docs.oracle.com/error-help/db/ora-00942/</message>
+    <frame>
+      <class>oracle.jdbc.driver.T4CTTIoer11</class>
+      <line>715</line>
+    </frame>
+    <frame>
+      <class>oracle.jdbc.driver.T4CTTIoer11</class>
+      <line>615</line>
+    </frame>
+    <frame>
+      <class>oracle.jdbc.driver.T4C8Oall</class>
+      <line>1372</line>
+    </frame>
+    <frame>
+      <class>oracle.jdbc.driver.T4CTTIfun</class>
+      <line>969</line>
+    </frame>
+    <frame>
+      <class>oracle.jdbc.driver.T4CTTIfun</class>
+      <line>237</line>
+    </frame>
+    <frame>
+      <class>oracle.jdbc.driver.T4C8Oall</class>
+      <line>524</line>
+    </frame>
+    <frame>
+      <class>oracle.jdbc.driver.T4CStatement</class>
+      <line>192</line>
+    </frame>
+    <frame>
+      <class>oracle.jdbc.driver.T4CStatement</class>
+      <line>1401</line>
+    </frame>
+    <frame>
+      <class>oracle.jdbc.driver.OracleStatement</class>
+      <line>2009</line>
+    </frame>
+    <frame>
+      <class>oracle.jdbc.driver.OracleStatement</class>
+      <line>1622</line>
+    </frame>
+    <frame>
+      <class>oracle.jdbc.driver.OracleStatement</class>
+      <line>2603</line>
+    </frame>
+    <frame>
+      <class>oracle.jdbc.driver.OracleStatement</class>
+      <line>2562</line>
+    </frame>
+    <frame>
+      <class>oracle.jdbc.driver.OracleStatement</class>
+      <line>2547</line>
+    </frame>
+    <frame>
+      <class>oracle.jdbc.driver.OracleStatementWrapper</class>
+      <line>325</line>
+    </frame>
+    <frame>
+      <class>oracle.jdbc.proxy.oracle$1dbtools$1raptor$1proxy$1driver$1oracle$1RaptorProxyOJDBCStatement$2oracle$1jdbc$1internal$1OracleStatement$$$Proxy</class>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.migration.datamove.online.ConstraintHandler</class>
+      <line>163</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.migration.datamove.online.ConstraintHandler</class>
+      <line>101</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.migration.datamove.online.DataMoveWorker</class>
+      <line>257</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.migration.workbench.core.ui.FullMigrateTask</class>
+      <line>1508</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.migration.workbench.core.ui.FullMigrateTask</class>
+      <line>449</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.migration.workbench.core.ui.FullMigrateTask</class>
+      <line>321</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.migration.workbench.core.ui.FullMigrateTask</class>
+      <line>154</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.raptor.backgroundTask.RaptorTask</class>
+      <line>204</line>
+    </frame>
+    <frame>
+      <class>java.util.concurrent.FutureTask</class>
+      <line>317</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.raptor.backgroundTask.RaptorTaskManager$RaptorFutureTask</class>
+      <line>798</line>
+    </frame>
+    <frame>
+      <class>java.util.concurrent.Executors$RunnableAdapter</class>
+      <line>572</line>
+    </frame>
+    <frame>
+      <class>java.util.concurrent.FutureTask</class>
+      <line>317</line>
+    </frame>
+    <frame>
+      <class>java.util.concurrent.ThreadPoolExecutor</class>
+      <line>1144</line>
+    </frame>
+    <frame>
+      <class>java.util.concurrent.ThreadPoolExecutor$Worker</class>
+      <line>642</line>
+    </frame>
+    <frame>
+      <class>java.lang.Thread</class>
+      <line>1575</line>
+    </frame>
+  </exception>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:18.212174400Z</date>
+  <nanos>174400</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>SEVERE</level>
+  <class>oracle.dbtools.migration.workbench.core.logging.MigrationLogUtil</class>
+  <message>Failed to disable constraints: Data Move</message>
+  <key>DataMove.DISABLE_CONSTRAINTS_FAILED</key>
+  <catalog>&lt;null&gt;</catalog>
+  <param>Data Move</param>
+  <param>oracle.dbtools.migration.workbench.core.logging.LogInfo@3ff29177</param>
+  <exception>
+    <message>java.sql.SQLSyntaxErrorException: ORA-00942: таблица или представление  "REALTOR_DB"."FEATURES" не существует
+
+https://docs.oracle.com/error-help/db/ora-00942/</message>
+    <frame>
+      <class>oracle.jdbc.driver.T4CTTIoer11</class>
+      <line>715</line>
+    </frame>
+    <frame>
+      <class>oracle.jdbc.driver.T4CTTIoer11</class>
+      <line>615</line>
+    </frame>
+    <frame>
+      <class>oracle.jdbc.driver.T4C8Oall</class>
+      <line>1372</line>
+    </frame>
+    <frame>
+      <class>oracle.jdbc.driver.T4CTTIfun</class>
+      <line>969</line>
+    </frame>
+    <frame>
+      <class>oracle.jdbc.driver.T4CTTIfun</class>
+      <line>237</line>
+    </frame>
+    <frame>
+      <class>oracle.jdbc.driver.T4C8Oall</class>
+      <line>524</line>
+    </frame>
+    <frame>
+      <class>oracle.jdbc.driver.T4CStatement</class>
+      <line>192</line>
+    </frame>
+    <frame>
+      <class>oracle.jdbc.driver.T4CStatement</class>
+      <line>1401</line>
+    </frame>
+    <frame>
+      <class>oracle.jdbc.driver.OracleStatement</class>
+      <line>2009</line>
+    </frame>
+    <frame>
+      <class>oracle.jdbc.driver.OracleStatement</class>
+      <line>1622</line>
+    </frame>
+    <frame>
+      <class>oracle.jdbc.driver.OracleStatement</class>
+      <line>2603</line>
+    </frame>
+    <frame>
+      <class>oracle.jdbc.driver.OracleStatement</class>
+      <line>2562</line>
+    </frame>
+    <frame>
+      <class>oracle.jdbc.driver.OracleStatement</class>
+      <line>2547</line>
+    </frame>
+    <frame>
+      <class>oracle.jdbc.driver.OracleStatementWrapper</class>
+      <line>325</line>
+    </frame>
+    <frame>
+      <class>oracle.jdbc.proxy.oracle$1dbtools$1raptor$1proxy$1driver$1oracle$1RaptorProxyOJDBCStatement$2oracle$1jdbc$1internal$1OracleStatement$$$Proxy</class>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.migration.datamove.online.ConstraintHandler</class>
+      <line>163</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.migration.datamove.online.ConstraintHandler</class>
+      <line>101</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.migration.datamove.online.DataMoveWorker</class>
+      <line>257</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.migration.workbench.core.ui.FullMigrateTask</class>
+      <line>1508</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.migration.workbench.core.ui.FullMigrateTask</class>
+      <line>449</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.migration.workbench.core.ui.FullMigrateTask</class>
+      <line>321</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.migration.workbench.core.ui.FullMigrateTask</class>
+      <line>154</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.raptor.backgroundTask.RaptorTask</class>
+      <line>204</line>
+    </frame>
+    <frame>
+      <class>java.util.concurrent.FutureTask</class>
+      <line>317</line>
+    </frame>
+    <frame>
+      <class>oracle.dbtools.raptor.backgroundTask.RaptorTaskManager$RaptorFutureTask</class>
+      <line>798</line>
+    </frame>
+    <frame>
+      <class>java.util.concurrent.Executors$RunnableAdapter</class>
+      <line>572</line>
+    </frame>
+    <frame>
+      <class>java.util.concurrent.FutureTask</class>
+      <line>317</line>
+    </frame>
+    <frame>
+      <class>java.util.concurrent.ThreadPoolExecutor</class>
+      <line>1144</line>
+    </frame>
+    <frame>
+      <class>java.util.concurrent.ThreadPoolExecutor$Worker</class>
+      <line>642</line>
+    </frame>
+    <frame>
+      <class>java.lang.Thread</class>
+      <line>1575</line>
+    </frame>
+  </exception>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:18.480267200Z</date>
+  <nanos>267200</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.datamove.online.DataMoveDrone</class>
+  <message>dbo.Favorites: Data Move information:Rows : 14 Errors: 0</message>
+  <param>Favorites, MD_TABLES, 472901DataMove</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:18.543157300Z</date>
+  <nanos>157300</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.datamove.online.DataMoveDrone</class>
+  <message>dbo.TicketMessages: Data Move information:Rows : 8 Errors: 0</message>
+  <param>TicketMessages, MD_TABLES, 487201DataMove</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:18.556431300Z</date>
+  <nanos>431300</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.datamove.online.DataMoveDrone</class>
+  <message>dbo.HouseFeatures: Data Move information:Rows : 98 Errors: 0</message>
+  <param>HouseFeatures, MD_TABLES, 471751DataMove</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:18.634605300Z</date>
+  <nanos>605300</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.datamove.online.DataMoveDrone</class>
+  <message>dbo.Notifications: Data Move information:Rows : 6 Errors: 0</message>
+  <param>Notifications, MD_TABLES, 473501DataMove</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:18.650645600Z</date>
+  <nanos>645600</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.datamove.online.DataMoveDrone</class>
+  <message>dbo.Contracts: Data Move information:Rows : 6 Errors: 0</message>
+  <param>Contracts, MD_TABLES, 477451DataMove</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:18.659757800Z</date>
+  <nanos>757800</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.datamove.online.DataMoveDrone</class>
+  <message>dbo.Bookings: Data Move information:Rows : 48 Errors: 0</message>
+  <param>Bookings, MD_TABLES, 475301DataMove</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:18.684220700Z</date>
+  <nanos>220700</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.datamove.online.DataMoveDrone</class>
+  <message>dbo.Houses: Data Move information:Rows : 10 Errors: 0</message>
+  <param>Houses, MD_TABLES, 465151DataMove</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:18.707336100Z</date>
+  <nanos>336100</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.datamove.online.DataMoveDrone</class>
+  <message>dbo.Invoices: Data Move information:Rows : 8 Errors: 0</message>
+  <param>Invoices, MD_TABLES, 479001DataMove</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:18.741916200Z</date>
+  <nanos>916200</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.datamove.online.DataMoveDrone</class>
+  <message>dbo.Payments: Data Move information:Rows : 8 Errors: 0</message>
+  <param>Payments, MD_TABLES, 480551DataMove</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:18.782703900Z</date>
+  <nanos>703900</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.datamove.online.DataMoveDrone</class>
+  <message>dbo.OwnerPayouts: Data Move information:Rows : 5 Errors: 0</message>
+  <param>OwnerPayouts, MD_TABLES, 481801DataMove</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:18.808126800Z</date>
+  <nanos>126800</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.datamove.online.DataMoveDrone</class>
+  <message>dbo.Reviews: Data Move information:Rows : 2 Errors: 0</message>
+  <param>Reviews, MD_TABLES, 483151DataMove</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:18.862670500Z</date>
+  <nanos>670500</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.datamove.online.DataMoveDrone</class>
+  <message>dbo.SupportTickets: Data Move information:Rows : 4 Errors: 0</message>
+  <param>SupportTickets, MD_TABLES, 484301DataMove</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:18.885476Z</date>
+  <nanos>476000</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.datamove.online.DataMoveDrone</class>
+  <message>dbo.TicketAttachments: Data Move information:Rows : 3 Errors: 0</message>
+  <param>TicketAttachments, MD_TABLES, 488751DataMove</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:18.955925400Z</date>
+  <nanos>925400</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.datamove.online.DataMoveDrone</class>
+  <message>dbo.Roles: Data Move information:Rows : 3 Errors: 0</message>
+  <param>Roles, MD_TABLES, 459451DataMove</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:19.017926900Z</date>
+  <nanos>926900</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.datamove.online.DataMoveDrone</class>
+  <message>dbo.Users: Data Move information:Rows : 12 Errors: 0</message>
+  <param>Users, MD_TABLES, 459901DataMove</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:19.019629800Z</date>
+  <nanos>629800</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.datamove.online.DataMoveDrone</class>
+  <message>dbo.Cities: Data Move information:Rows : 4 Errors: 0</message>
+  <param>Cities, MD_TABLES, 461551DataMove</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:19.058606Z</date>
+  <nanos>606000</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.datamove.online.DataMoveDrone</class>
+  <message>dbo.Districts: Data Move information:Rows : 12 Errors: 0</message>
+  <param>Districts, MD_TABLES, 462201DataMove</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:19.069822100Z</date>
+  <nanos>822100</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.datamove.online.DataMoveDrone</class>
+  <message>dbo.Types: Data Move information:Rows : 5 Errors: 0</message>
+  <param>Types, MD_TABLES, 463251DataMove</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:19.178764700Z</date>
+  <nanos>764700</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.datamove.online.DataMoveDrone</class>
+  <message>dbo.HousesPhotos: Data Move information:Rows : 18 Errors: 0</message>
+  <param>HousesPhotos, MD_TABLES, 470901DataMove</param>
+
+</record>
+<record>
+  <date>2026-04-28T08:59:19.283704800Z</date>
+  <nanos>704800</nanos>
+  <logger>oracle.dbtools.migration.workbench.core.MigrationLogResourceBundle</logger>
+  <level>INFO</level>
+  <class>oracle.dbtools.migration.datamove.online.DataMoveDrone</class>
+  <message>dbo.AuditLog: Data Move information:Rows : 82 Errors: 0</message>
+  <param>AuditLog, MD_TABLES, 458101DataMove</param>
+
+</record>

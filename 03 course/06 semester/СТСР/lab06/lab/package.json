@@ -1,0 +1,22 @@
+{
+	"name": "m0603-zmorok",
+	"version": "1.0.1",
+	"description": "Test module for sending email via nodemailer.",
+	"main": "m0603.js",
+	"type": "commonjs",
+	"files": [
+		"m0603.js",
+		".env.example"
+	],
+	"keywords": [
+		"nodemailer",
+		"email",
+		"smtp"
+	],
+	"author": "zmorok",
+	"dependencies": {
+		"dotenv": "^17.3.1",
+		"m0603-zmorok": "^1.0.1",
+		"nodemailer": "^8.0.3"
+	}
+}

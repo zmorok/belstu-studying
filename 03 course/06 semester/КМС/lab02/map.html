@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Кликабельные зоны на фото</title>
+  <link rel="stylesheet" href="./map.css">
+</head>
+
+<body>
+  <div class="wrap" id="wrap">
+    <img id="photo" src="photo.jpg" alt="Резак для бумаги" />
+
+    <!-- viewBox 0..100 по обеим осям => координаты зон в процентах -->
+    <svg class="overlay" id="overlay" viewBox="0 0 100 100" preserveAspectRatio="none"></svg>
+  </div>
+
+  <div class="hud" id="hud">
+    Нажми на зону — появится её название (и при желании можно озвучить).
+  </div>
+
+</body>
+
+<script src="map.js"></script>
+
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторная работа 2</title>
+  <link rel="stylesheet" href="./xmlhttprequest.css" />
+</head>
+
+<body>
+  <h1>Данные студента</h1>
+
+  <div class="box">
+    <div class="muted">ФИО (подгрузится асинхронно):</div>
+    <div id="fio">Загрузка...</div>
+  </div>
+
+  <script>
+    (function () {
+      const fioEl = document.getElementById("fio");
+      const xhr = new XMLHttpRequest();
+
+      xhr.open("GET", "/api/name", true);
+
+      xhr.onreadystatechange = function () {
+        if (xhr.readyState !== 4) return;
+
+        if (xhr.status === 200) fioEl.textContent = xhr.responseText;
+        else fioEl.textContent = "Ошибка: " + xhr.status;
+      };
+
+      xhr.onerror = function () {
+        fioEl.textContent = "Сетевая ошибка";
+      };
+
+      xhr.send();
+    })();
+  </script>
+</body>
+
+</html>

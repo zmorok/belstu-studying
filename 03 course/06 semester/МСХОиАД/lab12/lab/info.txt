@@ -1,0 +1,35 @@
+для лабы репликации:
+делаем отдельную сеть:
+docker network create oracle-net
+
+делаем два контейнера:
+docker run -d --name oracle-main --hostname oracle-main --user oracle --network oracle-net -p 1523:1521 -e ORACLE_PASSWORD=125634 -v oracle-main-volume:/opt/oracle/oradata gvenzl/oracle-free:23.26.1
+
+docker run -d --name oracle-remote --hostname oracle-remote --user oracle --network oracle-net -p 1524:1521 -e ORACLE_PASSWORD=125634 -e APP_USER=remote_user -e APP_USER_PASSWORD=remote_pass_123 -v oracle-remote-volume:/opt/oracle/oradata gvenzl/oracle-free:23.26.1
+
+#################################################################################
+топология:
+oracle-main   = издатель / publisher
+oracle-remote = подписчик / subscriber
+
+oracle-remote подключается к oracle-main через DB LINK и обновляет локальную MATERIALIZED VIEW
+репликация моментальными снимками через Materialized View + Database Link
+роль распространителя выполняет механизм Oracle Database Link + Materialized View refresh
+#################################################################################
+
+в скрипте 01_main.sql
+- от лица SYS main создаётся юзер с грантами;
+- далее переключаемся на юзера и от него создаётся таблица с данными;
+- потом обратно на SYS main, чтобы создать юзера для DBLINK.
+
+в скрипте 02_remote.sql
+- от лица SYS remote донастройка грантов для remote_user;
+- после переключение на юзера и создание DBLINK с проверкой коннекта
+  создание материализованного представления как локальный физический
+  снапшот данных с таблицы через DBLINK.
+
+в скрипте 03_replica.sql
+- вставка данных от лица user на стороне main в таблицу и
+  выборка строк с новыми значениями;
+- на стороне remote от юзера сначала выборка строк старых данных
+  потом обновление представления и выборка уже новых данных.

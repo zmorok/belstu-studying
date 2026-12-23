@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fetch</title>
+  <link rel="stylesheet" href="./fetch.css" />
+</head>
+
+<body>
+  <h1>Данные студента</h1>
+
+  <div class="box">
+    <div class="muted">ФИО (подгрузится через fetch):</div>
+    <div id="fio">Загрузка...</div>
+  </div>
+
+  <script>
+    const fioEl = document.getElementById("fio");
+
+    fetch("/api/name", { method: "GET" })
+      .then((res) => {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.text();
+      })
+      .then((text) => {
+        fioEl.textContent = text;
+      })
+      .catch((err) => {
+        fioEl.textContent = "Ошибка: " + err.message;
+      });
+  </script>
+</body>
+
+</html>

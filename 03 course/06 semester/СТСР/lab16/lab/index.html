@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <title>GraphQL lab16</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+
+    textarea {
+      width: 100%;
+      height: 250px;
+      font-family: Consolas, monospace;
+      font-size: 16px;
+    }
+
+    button {
+      margin: 5px 5px 5px 0;
+      padding: 10px 15px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .run-button {
+      margin-top: 10px;
+      padding: 10px 25px;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    .buttons {
+      margin-bottom: 15px;
+    }
+
+    pre {
+      margin-top: 20px;
+      padding: 15px;
+      background: #f2f2f2;
+      border: 1px solid #ccc;
+      white-space: pre-wrap;
+      font-family: Consolas, monospace;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>GraphQL lab16</h1>
+
+  <div class="buttons">
+    <button onclick="setQuery('getFaculties')">getFaculties</button>
+    <button onclick="setQuery('getPulpits')">getPulpits</button>
+    <button onclick="setQuery('getTeachers')">getTeachers</button>
+    <button onclick="setQuery('getSubjects')">getSubjects</button>
+
+    <br>
+
+    <button onclick="setQuery('getFacultyByCode')">getFaculties by code</button>
+    <button onclick="setQuery('getTeachersByFaculty')">getTeachersByFaculty</button>
+    <button onclick="setQuery('getSubjectsByFaculties')">getSubjectsByFaculties</button>
+
+    <br>
+
+    <button onclick="setQuery('setFaculty')">setFaculty</button>
+    <button onclick="setQuery('setPulpit')">setPulpit</button>
+    <button onclick="setQuery('setTeacher')">setTeacher</button>
+    <button onclick="setQuery('setSubject')">setSubject</button>
+
+    <br>
+
+    <button onclick="setQuery('delFaculty')">delFaculty</button>
+    <button onclick="setQuery('delPulpit')">delPulpit</button>
+    <button onclick="setQuery('delTeacher')">delTeacher</button>
+    <button onclick="setQuery('delSubject')">delSubject</button>
+  </div>
+
+  <textarea id="query"></textarea>
+
+  <br>
+
+  <button class="run-button" onclick="sendQuery()">Run</button>
+
+  <pre id="result"></pre>
+
+  <script>
+    const queries = {
+      getFaculties: `{getFaculties {faculty, faculty_name}}`,
+      getPulpits: `{getPulpits {pulpit, pulpit_name, faculty}}`,
+      getTeachers: `{getTeachers {teacher, teacher_name, pulpit}}`,
+      getSubjects: `{getSubjects {subject, subject_name, pulpit}}`,
+      getFacultyByCode: `{getFaculties(faculty: "ИТ") {faculty, faculty_name}}`,
+      getTeachersByFaculty: `{getTeachersByFaculty(faculty: "ИТ") {teacher, teacher_name, pulpit}}`,
+      getSubjectsByFaculties: `{getSubjectsByFaculties(faculty: "ИТ") {pulpit, pulpit_name, faculty, subjects {subject, subject_name, pulpit}}}`,
+
+      setFaculty: `mutation {setFaculty(faculty: {faculty: "TEST", faculty_name: "Тестовый факультет"}) {faculty, faculty_name}}`,
+      setPulpit: `mutation {setPulpit(pulpit: {pulpit: "TEST_PULPIT", pulpit_name: "Тестовая кафедра", faculty: "TEST"}) {pulpit, pulpit_name, faculty}}`,
+      setTeacher: `mutation {setTeacher(teacher: {teacher: "TST_T", teacher_name: "Тестовый преподаватель", pulpit: "TEST_PULPIT"}) {teacher, teacher_name, pulpit}}`,
+      setSubject: `mutation {setSubject(subject: {subject: "TST_S", subject_name: "Тестовая дисциплина", pulpit: "TEST_PULPIT"}) {subject, subject_name, pulpit}}`,
+
+      delFaculty: `mutation {delFaculty(faculty: "TEST")}`,
+      delPulpit: `mutation {delPulpit(pulpit: "TEST_PULPIT")}`,
+      delTeacher: `mutation {delTeacher(teacher: "TST_T")}`,
+      delSubject: `mutation {delSubject(subject: "TST_S")}`
+    }
+
+    function setQuery(name) {
+      document.getElementById('query').value = queries[name]
+      document.getElementById('result').textContent = ''
+    }
+
+    function sendQuery() {
+      const query = document.getElementById('query').value
+
+      fetch('/graphql', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ query: query })
+      })
+        .then(response => response.json())
+        .then(data => {
+          document.getElementById('result').textContent = JSON.stringify(data, null, 2)
+        })
+        .catch(error => {
+          document.getElementById('result').textContent = error.message
+        })
+    }
+
+    setQuery('getFaculties')
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <title>14-01</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 30px;
+      background: #f5f5f5;
+    }
+
+    h1 {
+      margin-bottom: 20px;
+    }
+
+    .block {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, .1);
+    }
+
+    input {
+      display: block;
+      width: 350px;
+      padding: 8px;
+      margin: 8px 0;
+    }
+
+    button {
+      padding: 8px 14px;
+      margin: 5px 5px 5px 0;
+      cursor: pointer;
+    }
+
+    pre {
+      background: #222;
+      color: #eee;
+      padding: 15px;
+      border-radius: 8px;
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>HTTP Server 14-01</h1>
+
+  <div class="block">
+    <h2>GET api/pulpits</h2>
+    <button onclick="getPulpits()">Получить кафедры</button>
+  </div>
+
+  <div class="block">
+    <h2>POST api/pulpits</h2>
+    <input id="postPulpit" placeholder="PULPIT">
+    <input id="postPulpitName" placeholder="PULPIT_NAME">
+    <input id="postFaculty" placeholder="FACULTY">
+    <button onclick="postPulpit()">Добавить кафедру</button>
+  </div>
+
+  <div class="block">
+    <h2>PUT api/pulpits</h2>
+    <input id="putPulpit" placeholder="PULPIT">
+    <input id="putPulpitName" placeholder="PULPIT_NAME">
+    <input id="putFaculty" placeholder="FACULTY">
+    <button onclick="putPulpit()">Изменить кафедру</button>
+  </div>
+
+  <div class="block">
+    <h2>DELETE api/pulpits/xyz</h2>
+    <input id="deletePulpit" placeholder="PULPIT">
+    <button onclick="deletePulpit()">Удалить кафедру</button>
+  </div>
+
+  <div class="block">
+    <h2>Ответ сервера</h2>
+    <pre id="result"></pre>
+  </div>
+
+  <script>
+    console.log('index.html script loaded')
+
+    const result = document.getElementById('result')
+
+    function show(data) {
+      console.log('show:', data)
+      result.textContent = JSON.stringify(data, null, 2)
+    }
+
+    async function request(url, options = {}) {
+      console.log('request:', url, options)
+
+      try {
+        const response = await fetch(url, options)
+        console.log('response:', response.status, response.statusText)
+
+        const text = await response.text()
+        console.log('raw response:', text)
+
+        const data = JSON.parse(text)
+        show(data)
+      } catch (error) {
+        console.error(error)
+        show({
+          error: 'Client error',
+          details: error.message
+        })
+      }
+    }
+
+    function getPulpits() {
+      console.log('getPulpits clicked')
+      request('/api/pulpits')
+    }
+
+    function postPulpit() {
+      console.log('postPulpit clicked')
+
+      request('/api/pulpits', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+          PULPIT: document.getElementById('postPulpit').value,
+          PULPIT_NAME: document.getElementById('postPulpitName').value,
+          FACULTY: document.getElementById('postFaculty').value
+        })
+      })
+    }
+
+    function putPulpit() {
+      console.log('putPulpit clicked')
+
+      request('/api/pulpits', {
+        method: 'PUT',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+          PULPIT: document.getElementById('putPulpit').value,
+          PULPIT_NAME: document.getElementById('putPulpitName').value,
+          FACULTY: document.getElementById('putFaculty').value
+        })
+      })
+    }
+
+    function deletePulpit() {
+      console.log('deletePulpit clicked')
+
+      const id = document.getElementById('deletePulpit').value
+
+      request('/api/pulpits/' + encodeURIComponent(id), {
+        method: 'DELETE'
+      })
+    }
+  </script>
+</body>
+
+</html>

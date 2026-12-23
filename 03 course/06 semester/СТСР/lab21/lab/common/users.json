@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "dima",
+      "password": "12345",
+      "displayName": "Dima"
+    },
+    {
+      "id": 2,
+      "username": "admin",
+      "password": "admin",
+      "displayName": "Administrator"
+    },
+    {
+      "id": 3,
+      "username": "student",
+      "password": "qwerty",
+      "displayName": "Student"
+    }
+  ]
+}

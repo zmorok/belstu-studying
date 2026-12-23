@@ -1,0 +1,4 @@
+runas /netonly /user:MSSQL-ANAL-SERV\mssql "C:\Program Files\Microsoft SQL Server Management Studio 22\Release\Common7\IDE\SSMS.exe"
+
+
+runas /netonly /user:MSSQL-ANAL-SERV\mssql "C:\Program Files\Microsoft Visual Studio\2026\Professional\Common7\IDE\devenv.exe"

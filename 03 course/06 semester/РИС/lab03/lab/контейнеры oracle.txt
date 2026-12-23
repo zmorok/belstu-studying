@@ -1,0 +1,9 @@
+для третьей лабы рис:
+
+делаем отдельную сеть:
+docker network create oracle-net
+
+делаем два контейнера:
+docker run -d --name oracle-main --hostname oracle-main --user oracle --network oracle-net -p 1523:1521 -e ORACLE_PASSWORD=125634 -v oracle-main-volume:/opt/oracle/oradata gvenzl/oracle-free:23.26.1
+
+docker run -d --name oracle-remote --hostname oracle-remote --user oracle --network oracle-net -p 1524:1521 -e ORACLE_PASSWORD=125634 -e APP_USER=remote_user -e APP_USER_PASSWORD=remote_pass_123 -v oracle-remote-volume:/opt/oracle/oradata gvenzl/oracle-free:23.26.1

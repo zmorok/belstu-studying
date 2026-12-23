@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>10-01</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+
+    button {
+      padding: 10px 16px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    #log {
+      margin-top: 20px;
+      padding: 10px;
+      border: 1px solid #999;
+      min-height: 300px;
+      white-space: pre-line;
+      background: #f7f7f7;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>10-01</h1>
+  <button id="startWS">startWS</button>
+
+  <div id="log"></div>
+
+  <script>
+    const log = document.getElementById('log');
+    const btn = document.getElementById('startWS');
+
+    function writeLog(text) {
+      const line = document.createElement('div');
+      line.textContent = `${new Date().toLocaleTimeString()} | ${text}`;
+      log.appendChild(line);
+    }
+
+    btn.addEventListener('click', () => {
+      const ws = new WebSocket('ws://localhost:4000');
+
+      let clientCounter = 0;
+      let sendInterval = null;
+      let stopTimeout = null;
+
+      ws.onopen = () => {
+        writeLog('WS соединение открыто');
+
+        sendInterval = setInterval(() => {
+          clientCounter++;
+          const msg = `10-01-client: ${clientCounter}`;
+          writeLog(`Отправлено: ${msg}`);
+          ws.send(msg);
+        }, 3000);
+
+        stopTimeout = setTimeout(() => {
+          clearInterval(sendInterval);
+          writeLog('25 секунд прошло. Отправка отменена.');
+          ws.close();
+        }, 25000);
+      };
+
+      ws.onmessage = (event) => {
+        writeLog(`Received: ${event.data}`);
+      };
+
+      ws.onclose = () => {
+        writeLog('WS соединение закрыто');
+        clearInterval(sendInterval);
+        clearTimeout(stopTimeout);
+      };
+
+      ws.onerror = () => {
+        writeLog('WS error');
+      };
+    });
+  </script>
+</body>
+
+</html>

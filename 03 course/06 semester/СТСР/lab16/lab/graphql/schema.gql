@@ -1,0 +1,74 @@
+type Faculty {
+	faculty: String
+	faculty_name: String
+}
+
+type Pulpit {
+	pulpit: String
+	pulpit_name: String
+	faculty: String
+}
+
+type Teacher {
+	teacher: String
+	teacher_name: String
+	pulpit: String
+}
+
+type Subject {
+	subject: String
+	subject_name: String
+	pulpit: String
+}
+
+type PulpitWithSubjects {
+	pulpit: String
+	pulpit_name: String
+	faculty: String
+	subjects: [Subject]
+}
+
+input FacultyInput {
+	faculty: String!
+	faculty_name: String!
+}
+
+input PulpitInput {
+	pulpit: String!
+	pulpit_name: String!
+	faculty: String!
+}
+
+input TeacherInput {
+	teacher: String!
+	teacher_name: String!
+	pulpit: String!
+}
+
+input SubjectInput {
+	subject: String!
+	subject_name: String!
+	pulpit: String!
+}
+
+type Query {
+	getFaculties(faculty: String): [Faculty]
+	getPulpits(pulpit: String): [Pulpit]
+	getTeachers(teacher: String): [Teacher]
+	getSubjects(subject: String): [Subject]
+
+	getTeachersByFaculty(faculty: String!): [Teacher]
+	getSubjectsByFaculties(faculty: String!): [PulpitWithSubjects]
+}
+
+type Mutation {
+	setFaculty(faculty: FacultyInput!): Faculty
+	setPulpit(pulpit: PulpitInput!): Pulpit
+	setTeacher(teacher: TeacherInput!): Teacher
+	setSubject(subject: SubjectInput!): Subject
+
+	delFaculty(faculty: String!): Boolean
+	delPulpit(pulpit: String!): Boolean
+	delTeacher(teacher: String!): Boolean
+	delSubject(subject: String!): Boolean
+}

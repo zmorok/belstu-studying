@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>06-02 SendMail</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 700px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      box-sizing: border-box;
+      font-size: 14px;
+    }
+
+    textarea {
+      min-height: 180px;
+      resize: vertical;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Приложение 06-02</h1>
+  <p>Отправка письма с помощью пакета <b>sendmail</b></p>
+
+  <form method="POST" action="/send">
+    <label for="from">Отправитель</label>
+    <input id="from" name="from" type="email" required placeholder="me@example.com" />
+
+    <label for="to">Получатель</label>
+    <input id="to" name="to" type="email" required placeholder="you@example.com" />
+
+    <label for="message">Сообщение</label>
+    <textarea id="message" name="message" required placeholder="Введите текст письма"></textarea>
+
+    <button type="submit">Отправить</button>
+  </form>
+</body>
+
+</html>
