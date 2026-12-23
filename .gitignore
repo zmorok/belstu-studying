@@ -1,32 +1,47 @@
+# Environment & secrets
 .env
+.env.local
+.env.*.local
 
-# ignore Visual Studio temporary files and build results
+# Visual Studio / C++ / C# build artifacts & local user state
 .vs/
-*.suo
-*.user
-*.pdb
-*.suo
-
 [Bb]in/
 [Oo]bj/
+x64/
+x86/
+Debug/
+Release/
+*.suo
+*.user
+*.userprefs
+*.pdb
+*.ilk
+*.ipch
+*.tlog
+*.dbmdl
+*.lck
 
-# Unity
+# Unity generated folders
 [Ll]ibrary/
 [Tt]emp/
-[Oo]bj/
 [Bb]uild/
 [Bb]uilds/
 [Ll]ogs/
 [Uu]ser[Ss]ettings/
-.vs/
-
-*.csproj
-*.sln
-*.user
-*.userprefs
 *.pidb
 *.booproj
 *.svd
 
-# NodeJS modules
+# Node.js
 node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & IDE junk
+Thumbs.db
+.DS_Store
+.idea/
